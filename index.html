@@ -1,369 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
-<meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: data: blob:; style-src 'unsafe-inline' file:; font-src file: data:; script-src 'none'; connect-src 'none'; media-src file: data:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>year_5_maths_worksheet_class1.md</title>
-<style type="text/css">
-  :root {
-    --bg: #f6f7f9;
-    --paper: #ffffff;
-    --text: #1f2937;
-    --muted: #4b5563;
-    --accent: #2563eb;
-    --accent-soft: #eff6ff;
-    --border: #e5e7eb;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.65;
-    color: var(--text);
-    background-color: var(--bg);
-    margin: 0;
-    padding: 32px 16px;
-  }
-
-  /* A tartalom egy fehér "lapra" rendezése */
-  body > * {
-    max-width: 780px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  /* Lapkeret hatás a törzs köré */
-  html {
-    background-color: var(--bg);
-  }
-
-  body {
-    max-width: 840px;
-    margin: 24px auto;
-    padding: 40px 48px;
-    background-color: var(--paper);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-  }
-
-  h1 {
-    font-size: 1.75rem;
-    color: #111827;
-    margin-top: 0;
-    margin-bottom: 16px;
-    padding-bottom: 12px;
-    border-bottom: 3px solid var(--accent);
-  }
-
-  h2 {
-    font-size: 1.3rem;
-    color: var(--accent);
-    background-color: var(--accent-soft);
-    padding: 8px 14px;
-    border-left: 4px solid var(--accent);
-    border-radius: 6px;
-    margin-top: 28px;
-    margin-bottom: 12px;
-  }
-
-  h3 {
-    font-size: 1.1rem;
-    color: #374151;
-    margin-top: 8px;
-    margin-bottom: 10px;
-  }
-
-  p {
-    margin-top: 0;
-    margin-bottom: 12px;
-  }
-
-  hr {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 28px 0;
-  }
-
-  ol {
-    padding-left: 24px;
-    margin-top: 8px;
-    margin-bottom: 16px;
-  }
-
-  li {
-    margin-bottom: 10px;
-    padding-left: 4px;
-  }
-
-  /* A válaszhelyek (____) kiemelése */
-  code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-    background-color: #f3f4f6;
-    color: #374151;
-    padding: 2px 6px;
-    border-radius: 4px;
-    font-size: 0.95em;
-    letter-spacing: 1px;
-  }
-
-  /* Section B számblokkja */
-  blockquote {
-    background-color: #f9fafb;
-    border: 1px solid var(--border);
-    border-left: 4px solid #6b7280;
-    border-radius: 6px;
-    padding: 12px 16px;
-    margin: 12px 0 18px 0;
-    text-align: center;
-    font-size: 1.05rem;
-  }
-
-  blockquote p {
-    margin: 0;
-  }
-
-  /* Táblázatok (Grocery Store, Sports Day) */
-  table {
-    width: 100%;
-    max-width: 460px;
-    border-collapse: collapse;
-    margin: 16px 0 20px 0;
-    font-size: 0.98rem;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-  }
-
-  thead {
-    background-color: var(--accent-soft);
-    color: #1e3a8a;
-  }
-
-  th, td {
-    padding: 10px 14px;
-    border-bottom: 1px solid var(--border);
-  }
-
-  tbody tr:nth-child(even) {
-    background-color: #f9fafb;
-  }
-
-  tbody tr:last-child td {
-    border-bottom: none;
-  }
-
-  /* Oldaltörés elkerülése exportáláskor / nyomtatáskor */
-  td, h1, h2, h3, h4, h5, p, ul, ol, li, blockquote, table {
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-
-  /* Mobilos nézet */
-  @media (max-width: 600px) {
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Többoldalas Markdown nézegető</title>
+  <style>
     body {
-      margin: 0;
-      padding: 20px 18px;
-      border-radius: 0;
-      border: none;
+      font-family: system-ui, sans-serif;
+      max-width: 760px;
+      margin: 32px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
     }
-  }
-
-  /* Nyomtatási nézet */
-  @media print {
-    html, body {
-      background-color: #ffffff;
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #ddd;
     }
-    body {
-      margin: 0;
-      padding: 0;
-      border: none;
-      box-shadow: none;
-      max-width: 100%;
+    nav button {
+      padding: 8px 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #f8f8f8;
+      cursor: pointer;
+      font-size: 0.95rem;
     }
-    hr {
-      display: none;
+    nav button:hover {
+      background: #eee;
     }
-  }
-</style>
-
+    nav button.aktiv {
+      background: #222;
+      color: #fff;
+      border-color: #222;
+    }
+    pre, code {
+      background: #f4f4f4;
+      border-radius: 4px;
+    }
+    pre {
+      padding: 12px;
+      overflow-x: auto;
+    }
+    code {
+      padding: 2px 5px;
+    }
+  </style>
 </head>
-<body class="vscode-body vscode-light" style="--omv-active-inline-code-bg: rgb(236, 236, 236); --omv-active-inline-code-fg: rgb(59, 59, 59); --omv-active-inline-code-radius: 4px; --omv-active-pre-bg: rgb(236, 236, 236); --omv-active-pre-border: rgb(240, 241, 242); --omv-active-pre-fg: rgb(59, 59, 59); --omv-active-pre-radius: 8px; --omv-bg: rgb(255, 255, 255); --omv-code-bg: rgb(236, 236, 236); --omv-code-fg: rgb(59, 59, 59); --omv-fg: rgb(32, 32, 32); --omv-mermaid-accent: rgb(0, 105, 204); --omv-mermaid-border: rgb(240, 241, 242); --omv-mermaid-muted: rgb(96, 96, 96); --omv-mermaid-panel-bg: rgb(236, 236, 236); --omv-mermaid-viewport-bg: rgb(236, 236, 236);">
-<article class="omv-preview">
+<body>
 
-<div class="omv-content markdown-body github-markdown-body" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark" style="--omv-active-inline-code-bg: rgb(236, 236, 236); --omv-active-inline-code-fg: rgb(59, 59, 59); --omv-active-inline-code-radius: 4px; --omv-active-pre-bg: rgb(236, 236, 236); --omv-active-pre-border: rgb(240, 241, 242); --omv-active-pre-fg: rgb(59, 59, 59); --omv-active-pre-radius: 8px; --omv-bg: rgb(255, 255, 255); --omv-code-bg: rgb(236, 236, 236); --omv-code-fg: rgb(59, 59, 59); --omv-fg: rgb(32, 32, 32); --omv-mermaid-accent: rgb(0, 105, 204); --omv-mermaid-border: rgb(240, 241, 242); --omv-mermaid-muted: rgb(96, 96, 96); --omv-mermaid-panel-bg: rgb(236, 236, 236); --omv-mermaid-viewport-bg: rgb(236, 236, 236);">
-<div class="github-markdown-content">
-<h1 id="atoz-educational-services-year-5-maths-worksheet" tabindex="-1" data-source-line="0" data-source-line-end="1">AtoZ Educational Services — Year 5 Maths Worksheet</h1>
-<hr data-source-line="2" data-source-line-end="3">
-<h2 id="section-a-10-marks" tabindex="-1" data-source-line="4" data-source-line-end="5">Section A (10 Marks)</h2>
-<p data-source-line="6" data-source-line-end="7"><strong>Answer the following questions</strong></p>
-<ol>
-<li><span class="omv-math-inline" data-math="NjggKyAyNDcgPQ=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>68</mn><mo>+</mo><mn>247</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">68 + 247 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">68</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">247</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="NCwyODYgKyA2MzkgPQ=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo separator="true">,</mo><mn>286</mn><mo>+</mo><mn>639</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">4,286 + 639 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.8389em; vertical-align: -0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right: 0.1667em;"></span><span class="mord">286</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">639</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="MTMuNDYgKyA4LjI3IC0gMy41OCA9"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13.46</mn><mo>+</mo><mn>8.27</mn><mo>−</mo><mn>3.58</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">13.46 + 8.27 - 3.58 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">13.46</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">8.27</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">3.58</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="NiwwMDAgLSAxLDg5OSA9"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo separator="true">,</mo><mn>000</mn><mo>−</mo><mn>1</mn><mo separator="true">,</mo><mn>899</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">6,000 - 1,899 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.8389em; vertical-align: -0.1944em;"></span><span class="mord">6</span><span class="mpunct">,</span><span class="mspace" style="margin-right: 0.1667em;"></span><span class="mord">000</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.8389em; vertical-align: -0.1944em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right: 0.1667em;"></span><span class="mord">899</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="MTY5LjA1IC0gMTk5Ljg5ID0="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>169.05</mn><mo>−</mo><mn>199.89</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">169.05 - 199.89 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">169.05</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">199.89</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code> <em>(Note: as printed on the worksheet)</em></li>
-<li><span class="omv-math-inline" data-math="NywwMDAuMDUgLSAyMzkuNzkgPQ=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo separator="true">,</mo><mn>000.05</mn><mo>−</mo><mn>239.79</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">7,000.05 - 239.79 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.8389em; vertical-align: -0.1944em;"></span><span class="mord">7</span><span class="mpunct">,</span><span class="mspace" style="margin-right: 0.1667em;"></span><span class="mord">000.05</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">239.79</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="OSBcdGltZXMgMjggPQ=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>×</mo><mn>28</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">9 \times 28 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">9</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">28</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="NDQgXHRpbWVzIDk2ID0="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>44</mn><mo>×</mo><mn>96</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">44 \times 96 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">44</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">96</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="OC45IFx0aW1lcyA5ID0="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.9</mn><mo>×</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">8.9 \times 9 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">8.9</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">9</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-<li><span class="omv-math-inline" data-math="MTIuOTkgXHRpbWVzIDEwMCA9"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.99</mn><mo>×</mo><mn>100</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">12.99 \times 100 =</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">12.99</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">100</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">=</span></span></span></span></span> <code>______</code></li>
-</ol>
-<hr data-source-line="19" data-source-line-end="20">
-<h2 id="section-b-5-marks" tabindex="-1" data-source-line="21" data-source-line-end="22">Section B (5 Marks)</h2>
-<p data-source-line="23" data-source-line-end="24"><strong>Use these numbers to answer the questions</strong></p>
-<blockquote>
-<p data-source-line="25" data-source-line-end="26"><strong>12.50</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>25</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>48.25</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>75</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>31.50</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <strong>60.75</strong></p>
-</blockquote>
-<ol>
-<li>What is the total of the two smallest numbers? <code>______</code></li>
-<li>Multiply the smallest number by the largest number. <code>______</code></li>
-<li>What is the difference between the two largest numbers? <code>______</code></li>
-<li>Multiply the difference between the largest and smallest numbers by 4. <code>______</code></li>
-<li>Multiply the difference between the second largest and the third smallest numbers by 10. <code>______</code></li>
-</ol>
-<hr data-source-line="33" data-source-line-end="34">
-<h2 id="section-c-5-marks" tabindex="-1" data-source-line="35" data-source-line-end="36">Section C (5 Marks)</h2>
-<h3 id="a-to-z-number-detective-challenge-can-you-find-the-mystery-number" tabindex="-1" data-source-line="37" data-source-line-end="38">A to Z Number Detective Challenge – Can You Find the Mystery Number?</h3>
-<p data-source-line="39" data-source-line-end="40">Read each set of clues carefully. Use your knowledge of place value, multiples, divisibility and number properties to work out the mystery number. Remember, every clue is important!</p>
-<ol>
-<li>My mystery number is greater than 100 but less than 150. It is a multiple of 11, and the sum of its digits is 6. What is my number? <code>______</code></li>
-<li>My mystery number has two digits. The tens digit is three times the units digit, and the sum of the two digits is 8. What is my number? <code>______</code></li>
-<li>My mystery number is an odd number between 120 and 140. It is divisible by both 3 and 5. What is my number? <code>______</code></li>
-<li>My mystery number has three digits. The hundreds digit is 3. The tens digit is twice the units digit, and the sum of all digits is 9. What is my number? <code>______</code></li>
-<li>My mystery number is between 300 and 400. It is a multiple of 25, its tens digit is 5, and the sum of its digits is 8. What is my number? <code>______</code></li>
-</ol>
-<hr data-source-line="47" data-source-line-end="48">
-<h2 id="section-d-5-marks" tabindex="-1" data-source-line="49" data-source-line-end="50">Section D (5 Marks)</h2>
-<h3 id="a-to-z-number-comparison-challenge" tabindex="-1" data-source-line="51" data-source-line-end="52">A to Z Number Comparison Challenge</h3>
-<p data-source-line="53" data-source-line-end="54">Calculate both sides carefully. Insert <code>&gt;</code>, <code>&lt;</code> or <code>=</code> in the space provided.</p>
-<ol>
-<li><span class="omv-math-inline" data-math="MTIuNSBcdGltZXMgNA=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.5</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">12.5 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">12.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">4</span></span></span></span></span> <code>____</code> <span class="omv-math-inline" data-math="NjIgLSAxNQ=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>62</mn><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">62 - 15</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">62</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">15</span></span></span></span></span></li>
-<li><span class="omv-math-inline" data-math="NzUuNSAtIDIwLjU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75.5</mn><mo>−</mo><mn>20.5</mn></mrow><annotation encoding="application/x-tex">75.5 - 20.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">75.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">20.5</span></span></span></span></span> <code>____</code> <span class="omv-math-inline" data-math="MTIgXHRpbWVzIDU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>×</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">12 \times 5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">12</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">5</span></span></span></span></span></li>
-<li><span class="omv-math-inline" data-math="OC41IFx0aW1lcyA2"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.5</mn><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">8.5 \times 6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">8.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">6</span></span></span></span></span> <code>____</code> <span class="omv-math-inline" data-math="MTAwIC0gNDk="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">100 - 49</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">100</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">49</span></span></span></span></span></li>
-<li><span class="omv-math-inline" data-math="NDIuNSArIDE3LjU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>42.5</mn><mo>+</mo><mn>17.5</mn></mrow><annotation encoding="application/x-tex">42.5 + 17.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">42.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">17.5</span></span></span></span></span> <code>____</code> <span class="omv-math-inline" data-math="MTIgXHRpbWVzIDU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>×</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">12 \times 5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">12</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">5</span></span></span></span></span></li>
-<li><span class="omv-math-inline" data-math="MTI1LjUgLSAyNS41"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>125.5</mn><mo>−</mo><mn>25.5</mn></mrow><annotation encoding="application/x-tex">125.5 - 25.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">125.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">25.5</span></span></span></span></span> <code>____</code> <span class="omv-math-inline" data-math="MTIuNSBcdGltZXMgOA=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.5</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">12.5 \times 8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">12.5</span><span class="mspace" style="margin-right: 0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right: 0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">8</span></span></span></span></span></li>
-</ol>
-<hr data-source-line="61" data-source-line-end="62">
-<h2 id="section-e-10-marks" tabindex="-1" data-source-line="63" data-source-line-end="64">Section E (10 Marks)</h2>
-<p data-source-line="65" data-source-line-end="66"><strong>Answer the following questions</strong></p>
-<ol>
-<li>AtoZ Educational Services ordered 24 boxes of Maths workbooks, with 36 books in each box. During the first week, 275 books were given to pupils, and another 189 books were used in Paper Classes. How many workbooks were left? <code>______</code></li>
-<li>A theatre has 28 rows of 36 seats. For an afternoon performance, 175 seats were empty. Of the people who attended, 248 were children. How many adults attended the performance? <code>______</code></li>
-<li>Ethan started revising at 4:38 pm and finished at 6:15 pm. He took a 17-minute break during this time. On the following day, he revised for another 48 minutes. How many minutes did Ethan spend revising altogether? <code>______</code></li>
-<li>AtoZ Educational Services printed 175 question papers on Monday. On Tuesday, 45 more were printed than on Monday. On Wednesday, twice as many were printed as on Monday. How many question papers were printed over the three days? <code>______</code></li>
-<li>A school collected £1,250 for charity. Year 4 raised £285.50 and Year 5 raised £127.75 more than Year 4. The remaining amount was raised by Year 6. How much did Year 6 raise? <code>______</code></li>
-<li>A farmer packed 1,440 apples equally into 24 boxes. He sold 15 full boxes and then sold another 85 individual apples. How many apples did he have left? <code>______</code></li>
-<li>An AtoZ pupil completed three Maths papers. The first took 48 minutes. The second took 12 minutes less than the first. The third took 15 minutes longer than the second. If the pupil started at 2:25 pm and took a 20-minute break between each paper, at what time did the pupil finish? <code>______</code></li>
-<li>A bookshop received 35 boxes containing 24 books in each box. During the week, it sold 285 books. The remaining books were arranged equally on 15 shelves. How many books were placed on each shelf? <code>______</code></li>
-<li>AtoZ Educational Services spent £348.75 on printing Maths books. The cost of printing English books was £126.50 more than the Maths books. A discount of £75 was then applied to the total bill. How much did AtoZ pay altogether? <code>______</code></li>
-<li>A water tank contained 2,500 litres of water. In the morning, 685 litres were used. During the afternoon, 275 litres more than the morning amount were used. Later, 450 litres were added to the tank. How many litres of water were in the tank at the end of the day? <code>______</code></li>
-</ol>
-<hr data-source-line="78" data-source-line-end="79">
-<h2 id="section-f-5-marks" tabindex="-1" data-source-line="80" data-source-line-end="81">Section F (5 Marks)</h2>
-<h3 id="atoz-grocery-store" tabindex="-1" data-source-line="82" data-source-line-end="83">AtoZ Grocery Store</h3>
-<p data-source-line="84" data-source-line-end="85">Welcome to the AtoZ Grocery Store! Use the price list to solve each shopping problem. You may need to calculate the cost of several items, total amounts and change. Read each question carefully and show your workings.</p>
-<table data-source-line="86" data-source-line-end="94">
-<thead>
-<tr>
-<th data-align="left" align="left" class="omv-align-left" style="text-align: left;">Item</th>
-<th data-align="center" align="center" class="omv-align-center" style="text-align: center;">Price</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Loaf of bread</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£1.85</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Carton of milk</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£1.45</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Box of cereal</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£3.75</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Bag of apples</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£2.65</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Orange juice</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£2.25</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Yoghurt</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">£0.85</td>
-</tr>
-</tbody>
-</table>
-<ol>
-<li>Mrs Patel buys 3 loaves of bread and 2 cartons of milk. She pays with a £10 note. How much change should she receive? <code>______</code></li>
-<li>An AtoZ teacher buys 2 boxes of cereal, 3 bags of apples and 2 yoghurts. What is the total cost of the shopping? <code>______</code></li>
-<li>Daniel has £15. He buys 2 cartons of milk and 3 bottles of orange juice. How much money does he have left? <code>______</code></li>
-<li>A customer buys 4 bags of apples and 2 boxes of cereal. She receives £1.90 change. How much money did she give the cashier? <code>______</code></li>
-<li>An AtoZ parent buys 3 loaves of bread, 2 boxes of cereal and 4 yoghurts. She pays with a £20 note. How much change should she receive? <code>______</code></li>
-</ol>
-<hr data-source-line="101" data-source-line-end="102">
-<h2 id="section-g-5-marks" tabindex="-1" data-source-line="103" data-source-line-end="104">Section G (5 Marks)</h2>
-<h3 id="find-the-starting-number" tabindex="-1" data-source-line="105" data-source-line-end="106">Find the Starting Number</h3>
-<p data-source-line="107" data-source-line-end="108">At AtoZ, we know the final answer, but the starting number has disappeared! Work backwards by reversing each operation to find the missing starting number. Remember: multiplication is reversed by division, and addition is reversed by subtraction. Find the starting number:</p>
-<ol>
-<li><code>[ ? ]</code> <span class="omv-math-inline" data-math="XHJpZ2h0YXJyb3cgXHRpbWVzIDQgXHJpZ2h0YXJyb3cgKyAyNSBccmlnaHRhcnJvdyAxMjU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mo>×</mo><mn>4</mn><mo>→</mo><mo>+</mo><mn>25</mn><mo>→</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">\rightarrow \times 4 \rightarrow + 25 \rightarrow 125</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.3669em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">×</span><span class="mord">4</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">+</span><span class="mord">25</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">125</span></span></span></span></span></li>
-<li><code>[ ? ]</code> <span class="omv-math-inline" data-math="XHJpZ2h0YXJyb3cgKyAzNSBccmlnaHRhcnJvdyBcdGltZXMgNSBccmlnaHRhcnJvdyAyMjU="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mo>+</mo><mn>35</mn><mo>→</mo><mo>×</mo><mn>5</mn><mo>→</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">\rightarrow + 35 \rightarrow \times 5 \rightarrow 225</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.3669em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">+</span><span class="mord">35</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">×</span><span class="mord">5</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">225</span></span></span></span></span></li>
-<li><code>[ ? ]</code> <span class="omv-math-inline" data-math="XHJpZ2h0YXJyb3cgXHRpbWVzIDcgXHJpZ2h0YXJyb3cgLSAyOCBccmlnaHRhcnJvdyAxNDA="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mo>×</mo><mn>7</mn><mo>→</mo><mo>−</mo><mn>28</mn><mo>→</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">\rightarrow \times 7 \rightarrow - 28 \rightarrow 140</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.3669em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">×</span><span class="mord">7</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">−</span><span class="mord">28</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">140</span></span></span></span></span></li>
-<li><code>[ ? ]</code> <span class="omv-math-inline" data-math="XHJpZ2h0YXJyb3cgLSAxOCBccmlnaHRhcnJvdyBcdGltZXMgNiBccmlnaHRhcnJvdyAxOTI="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mo>−</mo><mn>18</mn><mo>→</mo><mo>×</mo><mn>6</mn><mo>→</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">\rightarrow - 18 \rightarrow \times 6 \rightarrow 192</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.3669em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">−</span><span class="mord">18</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">×</span><span class="mord">6</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">192</span></span></span></span></span></li>
-<li><code>[ ? ]</code> <span class="omv-math-inline" data-math="XHJpZ2h0YXJyb3cgKyAyNSBccmlnaHRhcnJvdyBcdGltZXMgNCBccmlnaHRhcnJvdyAtIDIwIFxyaWdodGFycm93IDI4MA=="><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo><mo>+</mo><mn>25</mn><mo>→</mo><mo>×</mo><mn>4</mn><mo>→</mo><mo>−</mo><mn>20</mn><mo>→</mo><mn>280</mn></mrow><annotation encoding="application/x-tex">\rightarrow + 25 \rightarrow \times 4 \rightarrow - 20 \rightarrow 280</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height: 0.3669em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">+</span><span class="mord">25</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">×</span><span class="mord">4</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.7278em; vertical-align: -0.0833em;"></span><span class="mord">−</span><span class="mord">20</span><span class="mspace" style="margin-right: 0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right: 0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height: 0.6444em;"></span><span class="mord">280</span></span></span></span></span></li>
-</ol>
-<hr data-source-line="115" data-source-line-end="116">
-<h2 id="section-h-5-marks" tabindex="-1" data-source-line="117" data-source-line-end="118">Section H (5 Marks)</h2>
-<h3 id="atoz-sports-day-the-big-race" tabindex="-1" data-source-line="119" data-source-line-end="120">AtoZ Sports Day – The Big Race</h3>
-<p data-source-line="121" data-source-line-end="122">Five children are competing in the AtoZ Sports Day Race. Use the information in the table to answer the questions.</p>
-<table data-source-line="123" data-source-line-end="130">
-<thead>
-<tr>
-<th data-align="left" align="left" class="omv-align-left" style="text-align: left;">Child</th>
-<th data-align="center" align="center" class="omv-align-center" style="text-align: center;">Race Time</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Adam</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">14.8 seconds</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Bella</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">13.6 seconds</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Charlie</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">15.25 seconds</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Diya</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">14.05 seconds</td>
-</tr>
-<tr>
-<td data-align="left" align="left" class="omv-align-left" style="text-align: left;">Ethan</td>
-<td data-align="center" align="center" class="omv-align-center" style="text-align: center;">13.85 seconds</td>
-</tr>
-</tbody>
-</table>
-<ol>
-<li>Who completed the race in the fastest time? <code>______</code></li>
-<li>What is the difference between the fastest and slowest race times? <code>______</code></li>
-<li>The AtoZ qualifying time is 14.00 seconds or less. Which children qualified? <code>______</code></li>
-<li>Charlie wants to improve his time by 1.50 seconds in the next race. What would his new time be? <code>______</code></li>
-<li>Arrange all five children in order from fastest to slowest. <code>______</code></li>
-</ol>
+  <nav id="menu">
+    <button data-file="fooldal.md" class="aktiv">Főoldal</button>
+    <button data-file="projektek.md">Projektek</button>
+    <button data-file="jegyzetek.md">Jegyzetek</button>
+  </nav>
 
-</div>
-</div>
-</article>
+  <main id="tartalom">Betöltés...</main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    const tartalomElem = document.getElementById('tartalom');
+    const gombok = document.querySelectorAll('#menu button');
+
+    // Megengedett fájlok listája (biztonsági szűréshez)
+    const engedelyezettFajlok = Array.from(gombok).map(g => g.dataset.file);
+
+    function betoltMarkdown(fajlnev) {
+      if (!engedelyezettFajlok.includes(fajlnev)) {
+        tartalomElem.textContent = 'Ismeretlen oldal.';
+        return;
+      }
+
+      // Aktív gomb kijelölése
+      gombok.forEach(gomb => {
+        gomb.classList.toggle('aktiv', gomb.dataset.file === fajlnev);
+      });
+
+      tartalomElem.textContent = 'Betöltés...';
+
+      fetch(fajlnev)
+        .then(valasz => {
+          if (!valasz.ok) throw new Error(`A(z) ${fajlnev} nem található.`);
+          return valasz.text();
+        })
+        .then(markdownSzoveg => {
+          tartalomElem.innerHTML = marked.parse(markdownSzoveg);
+        })
+        .catch(hiba => {
+          tartalomElem.textContent = hiba.message;
+        });
+    }
+
+    // Kattintás kezelése a menügombokon
+    gombok.forEach(gomb => {
+      gomb.addEventListener('click', () => {
+        const fajl = gomb.dataset.file;
+        window.location.hash = fajl;
+        betoltMarkdown(fajl);
+      });
+    });
+
+    // Böngésző Vissza/Előre gomb és közvetlen URL-hash kezelése
+    function indulaskorVagyHashValtaskor() {
+      const hashFajl = window.location.hash.replace('#', '');
+      const kezdoFajl = engedelyezettFajlok.includes(hashFajl) ? hashFajl : 'fooldal.md';
+      betoltMarkdown(kezdoFajl);
+    }
+
+    window.addEventListener('hashchange', indulaskorVagyHashValtaskor);
+    indulaskorVagyHashValtaskor();
+  </script>
+
 </body>
 </html>
