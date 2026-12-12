@@ -6,36 +6,77 @@
   <title>Tutor for Children</title>
   <style>
     body {
-      font-family: system-ui, sans-serif;
-      max-width: 760px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
       margin: 32px auto;
       padding: 0 20px;
-      line-height: 1.6;
+      line-height: 1.65;
       color: #222;
+      background-color: #fafafa;
     }
     nav {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
       padding-bottom: 16px;
-      margin-bottom: 24px;
+      margin-bottom: 28px;
       border-bottom: 1px solid #ddd;
     }
     nav button {
-      padding: 8px 14px;
+      padding: 8px 16px;
       border: 1px solid #ccc;
       border-radius: 6px;
-      background: #f8f8f8;
+      background: #fff;
+      color: #222;
       cursor: pointer;
       font-size: 0.95rem;
     }
     nav button:hover {
-      background: #eee;
+      background: #f0f0f0;
     }
-    nav button.aktiv {
+    nav button.active {
       background: #222;
       color: #fff;
       border-color: #222;
+    }
+    main {
+      background: #fff;
+      padding: 28px 32px;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+    }
+    h1, h2, h3 {
+      line-height: 1.3;
+      margin-top: 1.4em;
+      margin-bottom: 0.6em;
+    }
+    h1:first-child {
+      margin-top: 0;
+    }
+    ol, ul {
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    th {
+      background: #f4f4f4;
+    }
+    blockquote {
+      margin: 16px 0;
+      padding: 10px 16px;
+      border-left: 4px solid #ccc;
+      background: #f9f9f9;
     }
     pre, code {
       background: #f4f4f4;
@@ -48,71 +89,76 @@
     code {
       padding: 2px 5px;
     }
+    @media (max-width: 600px) {
+      main {
+        padding: 18px 16px;
+      }
+    }
   </style>
 </head>
 <body>
 
   <nav id="menu">
-    <button data-file="main.md" class="aktiv">MAIN</button>
+    <button data-file="main.md" class="active">MAIN</button>
     <button data-file="math.md">MATH</button>
     <button data-file="english.md">ENGLISH</button>
     <button data-file="help.md">HELP</button>
   </nav>
 
-  <main id="tartalom">Betöltés...</main>
+  <main id="content">Loading...</main>
 
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script>
-    const tartalomElem = document.getElementById('tartalom');
-    const gombok = document.querySelectorAll('#menu button');
+    const contentEl = document.getElementById('content');
+    const buttons = document.querySelectorAll('#menu button');
 
-    // Megengedett fájlok listája (biztonsági szűréshez)
-    const engedelyezettFajlok = Array.from(gombok).map(g => g.dataset.file);
+    // Allow-list of Markdown files based on the navigation buttons
+    const allowedFiles = Array.from(buttons).map(btn => btn.dataset.file);
 
-    function betoltMarkdown(fajlnev) {
-      if (!engedelyezettFajlok.includes(fajlnev)) {
-        tartalomElem.textContent = 'Ismeretlen oldal.';
+    function loadMarkdown(fileName) {
+      if (!allowedFiles.includes(fileName)) {
+        contentEl.textContent = 'Unknown page.';
         return;
       }
 
-      // Aktív gomb kijelölése
-      gombok.forEach(gomb => {
-        gomb.classList.toggle('aktiv', gomb.dataset.file === fajlnev);
+      // Highlight the active button
+      buttons.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.file === fileName);
       });
 
-      tartalomElem.textContent = 'Betöltés...';
+      contentEl.textContent = 'Loading...';
 
-      fetch(fajlnev)
-        .then(valasz => {
-          if (!valasz.ok) throw new Error(`A(z) ${fajlnev} nem található.`);
-          return valasz.text();
+      fetch(fileName)
+        .then(response => {
+          if (!response.ok) throw new Error(`Could not load ${fileName}.`);
+          return response.text();
         })
-        .then(markdownSzoveg => {
-          tartalomElem.innerHTML = marked.parse(markdownSzoveg);
+        .then(markdownText => {
+          contentEl.innerHTML = marked.parse(markdownText);
         })
-        .catch(hiba => {
-          tartalomElem.textContent = hiba.message;
+        .catch(error => {
+          contentEl.textContent = error.message;
         });
     }
 
-    // Kattintás kezelése a menügombokon
-    gombok.forEach(gomb => {
-      gomb.addEventListener('click', () => {
-        const fajl = gomb.dataset.file;
-        window.location.hash = fajl;
-        betoltMarkdown(fajl);
+    // Handle menu button clicks
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const file = btn.dataset.file;
+        window.location.hash = file;
+        loadMarkdown(file);
       });
     });
 
-    // Böngésző Vissza/Előre gomb és közvetlen URL-hash kezelése
-    function indulaskorVagyHashValtaskor() {
-      const hashFajl = window.location.hash.replace('#', '');
-      const kezdoFajl = engedelyezettFajlok.includes(hashFajl) ? hashFajl : 'fooldal.md';
-      betoltMarkdown(kezdoFajl);
+    // Handle initial load, direct URL hash, and browser Back/Forward buttons
+    function handleHashChange() {
+      const hashFile = window.location.hash.replace('#', '');
+      const initialFile = allowedFiles.includes(hashFile) ? hashFile : 'main.md';
+      loadMarkdown(initialFile);
     }
 
-    window.addEventListener('hashchange', indulaskorVagyHashValtaskor);
-    indulaskorVagyHashValtaskor();
+    window.addEventListener('hashchange', handleHashChange);
+    handleHashChange();
   </script>
 
 </body>
