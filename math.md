@@ -8,6 +8,8 @@
 
 ## Section A
 
+### Basics
+
 **Answer the following questions**
 
 1. 68 + 247 = `______`
@@ -24,6 +26,8 @@
 ---
 
 ## Section B
+
+### Match
 
 **Use these numbers to answer the questions**
 
@@ -66,6 +70,8 @@ Calculate both sides carefully. Insert `>`, `<` or `=` in the space provided.
 ---
 
 ## Section E
+
+### Answers
 
 **Answer the following questions**
 
