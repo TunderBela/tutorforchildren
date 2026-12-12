@@ -4,94 +4,225 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tutor for Children</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 780px;
-      margin: 32px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-      color: #222;
-      background-color: #fafafa;
+    :root {
+      --bg-page: #fdf8ee;
+      --bg-card: #ffffff;
+      --text-main: #2b3440;
+      --text-soft: #546275;
+      --sky: #3b82f6;
+      --sky-light: #e0f2fe;
+      --mint: #10b981;
+      --mint-light: #d1fae5;
+      --sun: #f59e0b;
+      --sun-light: #fef3c7;
+      --coral: #f97316;
+      --coral-light: #ffedd5;
+      --border: #e6dfd1;
     }
+
+    body {
+      font-family: "Nunito", "Comic Sans MS", "Chalkboard SE", system-ui, sans-serif;
+      font-size: 16.5px;
+      max-width: 800px;
+      margin: 28px auto;
+      padding: 0 18px 40px;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+    }
+
     nav {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
-      padding-bottom: 16px;
-      margin-bottom: 28px;
-      border-bottom: 1px solid #ddd;
+      padding: 12px 14px;
+      margin-bottom: 24px;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 4px 0 rgba(43, 52, 64, 0.05);
     }
+
     nav button {
-      padding: 8px 16px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      background: #fff;
-      color: #222;
+      font-family: "Fredoka", "Nunito", system-ui, sans-serif;
+      font-weight: 600;
+      padding: 8px 18px;
+      border: 2px solid transparent;
+      border-radius: 999px;
+      background: var(--sky-light);
+      color: #1d4ed8;
       cursor: pointer;
-      font-size: 0.95rem;
+      font-size: 0.98rem;
+      letter-spacing: 0.02em;
+      transition: transform 0.12s ease, background-color 0.15s ease;
     }
+
+    /* Subtle friendly tint per button */
+    nav button[data-file="math.md"] {
+      background: var(--mint-light);
+      color: #047857;
+    }
+
+    nav button[data-file="english.md"] {
+      background: var(--sun-light);
+      color: #b45309;
+    }
+
+    nav button[data-file="help.md"] {
+      background: var(--coral-light);
+      color: #c2410c;
+    }
+
     nav button:hover {
-      background: #f0f0f0;
+      transform: translateY(-1px);
+      filter: brightness(0.97);
     }
+
     nav button.active {
-      background: #222;
-      color: #fff;
-      border-color: #222;
+      background: var(--sky);
+      color: #ffffff;
+      border-color: #1d4ed8;
+      box-shadow: 0 3px 0 #1d4ed8;
     }
+
+    nav button[data-file="math.md"].active {
+      background: var(--mint);
+      border-color: #047857;
+      box-shadow: 0 3px 0 #047857;
+    }
+
+    nav button[data-file="english.md"].active {
+      background: var(--sun);
+      border-color: #b45309;
+      box-shadow: 0 3px 0 #b45309;
+    }
+
+    nav button[data-file="help.md"].active {
+      background: var(--coral);
+      border-color: #c2410c;
+      box-shadow: 0 3px 0 #c2410c;
+    }
+
     main {
-      background: #fff;
+      background: var(--bg-card);
       padding: 28px 32px;
-      border: 1px solid #e5e5e5;
-      border-radius: 8px;
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 6px 0 rgba(43, 52, 64, 0.05);
     }
+
     h1, h2, h3 {
+      font-family: "Fredoka", "Nunito", system-ui, sans-serif;
       line-height: 1.3;
       margin-top: 1.4em;
       margin-bottom: 0.6em;
+      color: #1e293b;
     }
+
     h1:first-child {
       margin-top: 0;
+      color: #0f766e;
+      font-size: 1.85rem;
     }
+
+    h2 {
+      font-size: 1.35rem;
+      color: #1d4ed8;
+      background: var(--sky-light);
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 10px;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      color: var(--text-soft);
+    }
+
+    hr {
+      border: none;
+      border-top: 2px dashed var(--border);
+      margin: 24px 0;
+    }
+
     ol, ul {
       padding-left: 24px;
     }
+
     li {
-      margin-bottom: 8px;
+      margin-bottom: 9px;
     }
+
+    li::marker {
+      font-weight: 700;
+      color: var(--coral);
+    }
+
     table {
       width: 100%;
-      border-collapse: collapse;
-      margin: 16px 0;
+      border-collapse: separate;
+      border-spacing: 0;
+      margin: 18px 0;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
     }
+
     th, td {
-      border: 1px solid #ddd;
-      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+      padding: 9px 14px;
       text-align: left;
     }
+
     th {
-      background: #f4f4f4;
+      font-family: "Fredoka", "Nunito", sans-serif;
+      background: var(--sun-light);
+      color: #92400e;
+      font-weight: 600;
     }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) td {
+      background: #fffdf7;
+    }
+
     blockquote {
       margin: 16px 0;
-      padding: 10px 16px;
-      border-left: 4px solid #ccc;
-      background: #f9f9f9;
+      padding: 12px 18px;
+      border-left: 5px solid var(--mint);
+      background: #f0fdf4;
+      border-radius: 0 12px 12px 0;
     }
+
     pre, code {
-      background: #f4f4f4;
-      border-radius: 4px;
+      background: #f1f5f9;
+      color: #0f172a;
+      border-radius: 6px;
     }
+
     pre {
       padding: 12px;
       overflow-x: auto;
     }
+
     code {
-      padding: 2px 5px;
+      padding: 2px 6px;
     }
+
     @media (max-width: 600px) {
+      body {
+        padding: 0 12px 28px;
+      }
       main {
-        padding: 18px 16px;
+        padding: 20px 16px;
+        border-radius: 16px;
       }
     }
   </style>
