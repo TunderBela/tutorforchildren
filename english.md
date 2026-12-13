@@ -6,7 +6,7 @@
 </summary>
 
 ## Section A
-For questions 1 to 10, underline the correct answer
+**For questions 1 to 10, underline the correct answer**
 
 1) Why did the Johnson family have to leave their own home?<br>
 a) They were moving to a larger house.<br>
@@ -81,7 +81,7 @@ e) Ginger - narrator's sister; Bella - Baker's daughter; Gracie - violinist
 ---
 
 ## Section B
-For questions 11 to 20, answer the following questions using full sentences
+*For questions 11 to 20, answer the following questions using full sentences*
 
 11) Why did the narrator have to travel back to the Bakers' house on his own one evening?
 `______________________________`
@@ -116,7 +116,7 @@ For questions 11 to 20, answer the following questions using full sentences
 ---
 
 ## Section C
-For questions 21 to 25, select the option that most accurately defines the meaning of each of the words listed below.
+*For questions 21 to 25, select the option that most accurately defines the meaning of each of the words listed below.*
 
 21) Vacate
 a) To repair something that has been damaged
@@ -156,7 +156,7 @@ e) Difficult to remember
 ---
 
 ## Section D
-Use the passage to answer the inference questions 26 to 32. Each question has TWO correct answers. You must select BOTH correct answers to receive a mark, and no half marks are provided.
+**Use the passage to answer the inference questions 26 to 32. Each question has TWO correct answers. You must select BOTH correct answers to receive a mark, and no half marks are provided.**
 
 26) What can we infer about Mr and Mrs Baker from their behaviour towards the Johnson family?
 a) They were patient with the disruption.
@@ -210,7 +210,7 @@ e) He regrets returning to his family home.
 ---
 
 ## Section E
-For Questions 33 to 45:
+*For Questions 33 to 45:*
 This paragraph contains many spelling errors. Identify 13 misspelt words, underline them, and rewrite the correct spellings in the space provided. The words do not need to be listed in the order they appear.
 
 ### Life Lesson
