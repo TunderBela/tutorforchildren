@@ -198,23 +198,30 @@
       border-radius: 0 12px 12px 0;
     }
 
-    pre, code {
-	  width: 30%;
-	  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-	  text-align: right;
-      background: paleturquoise;
-      color: black;
-      border-radius: 6px;
-    }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  background: paleturquoise;
+  color: black;
+  border-radius: 6px;
+  padding: 2px 6px;
+}
 
-    pre {
-      padding: 12px;
-      overflow-x: auto;
-    }
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  background: paleturquoise;
+  color: black;
+  border-radius: 6px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  max-width: 360px;
+  text-align: left;
+}
 
-    code {
-      padding: 2px 6px;
-    }
+pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
 
     @media (max-width: 600px) {
       body {
