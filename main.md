@@ -1,7 +1,3 @@
 # TUTOR FOR CHILDREN
 
-## Math
-
-
-
-## English
+Worksheets for practicing MATHS and ENGLISH.
