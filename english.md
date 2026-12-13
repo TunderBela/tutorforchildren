@@ -15,63 +15,63 @@ c) Their house had been flooded.<br>
 d) They wanted to live closer to school.<br>
 e) Their house was being sold.
 
-2) Who offered the Johnson family somewhere to stay?<br>
+3) Who offered the Johnson family somewhere to stay?<br>
 a) Mr Baker<br>
 b) The narrator's teacher<br>
 c) Mrs Johnson's sister<br>
 d) The narrator's grandparents<br>
 e) One of their neighbours
 
-3) How did the narrator travel home on the particular evening described?<br>
+4) How did the narrator travel home on the particular evening described?<br>
 a) By train<br>
 b) On foot<br>
 c) By bicycle<br>
 d) By bus<br>
 e) By car
 
-4) Where did the Johnson family create their makeshift sleeping area?<br>
+5) Where did the Johnson family create their makeshift sleeping area?<br>
 a) In the kitchen<br>
 b) In the loft<br>
 c) In the living room<br>
 d) In the hallway<br>
 e) In the dining room
 
-5) What instrument was Ginger playing?<br>
+6) What instrument was Ginger playing?<br>
 a) The piano<br>
 b) The flute<br>
 c) The guitar<br>
 d) The violin<br>
 e) The trumpet
 
-6) What two things did the Johnson children have to do to their sleeping area before breakfast? (Select the one option that gives both correct answers.)<br>
+7) What two things did the Johnson children have to do to their sleeping area before breakfast? (Select the one option that gives both correct answers.)<br>
 a) Fold their clothes and move their pillows<br>
 b) Deflate their airbeds and fold their blankets<br>
 c) Make their beds and sweep the living room<br>
 d) Carry their airbeds upstairs and collect their clothes<br>
 e) Fold their blankets and move the sofa
 
-7) Which statement correctly describes the narrator's usual journey to school before and after leaving the family home?<br>
+8) Which statement correctly describes the narrator's usual journey to school before and after leaving the family home?<br>
 a) He previously travelled by car but could now walk.<br>
 b) He previously took the bus but was now driven by his father.<br>
 c) He previously lived within walking distance but was now usually driven by his father.<br>
 d) He previously cycled but now travelled by bus every day.<br>
 e) He was driven by his father both before and after moving.
 
-8) Which two activities did the narrator mention doing with the younger children?<br>
+9) Which two activities did the narrator mention doing with the younger children?<br>
 a) Playing football and building models<br>
 b) Building car tracks and playing "bulldog"<br>
 c) Playing computer games and building car tracks<br>
 d) Watching television and playing "bulldog"<br>
 e) Playing board games and building models
 
-9) Which sequence of events is correct?<br>
+10) Which sequence of events is correct?<br>
 a) The narrator heard the violin → arrived home → went towards the loft → saw Ginger.<br>
 b) The narrator arrived home → saw Ginger playing → climbed the stairs → decided to use the PlayStation.<br>
 c) The narrator arrived home → slipped in unnoticed → encountered Ginger playing → tiptoed away.<br>
 d) The narrator played on the PlayStation → came downstairs → saw Ginger → left the house.<br>
 e) The narrator arrived home → spoke to his parents → saw Ginger → joined the younger children.
 
-10) Which option correctly matches the three girls with what is described in the passage?<br>
+11) Which option correctly matches the three girls with what is described in the passage?<br>
 a) Ginger - violinist; Bella - audience member; Gracie - audience member<br>
 b) Ginger - audience member; Bella - violinist; Gracie - audience member<br>
 c) Ginger - violinist; Bella - Baker's daughter; Gracie - narrator's sister<br>
