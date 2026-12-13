@@ -210,12 +210,13 @@ pre {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
   background: paleturquoise;
   color: black;
-  border-radius: 6px;
-  padding: 12px 16px;
+  border-radius: 8px;
+  padding: 12px 24px;       /* Oldalt kicsit több hely (24px), hogy szellős legyen */
+  width: fit-content;       /* Flexibilisen a szöveg szélességéhez igazodik */
+  max-width: 100%;          /* Mobilon se lógjon ki a képernyőről */
   overflow-x: auto;
-  max-width: 256px;
-  text-align: right;
-  display: flex;
+  text-align: right;        /* A sorok jobbra igazítása a dobozon belül */
+  line-height: 1.5;         /* Kellemesebb sorköz a számoknak */
 }
 
 pre code {
