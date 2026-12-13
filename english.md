@@ -223,10 +223,18 @@ The passage therefore reminds us not to judge difficult circumstances solely by 
 
 Ultimately, hapiness does not always emerge from comfort or perfection. Sometimes it is discovered in the most unexpected and chaotic circumstaences. Life's greatest lessons often arise from adversity: we learn to adapt, appreciate the kindness of others and recognise that even temporary hardships can leave behind enduring memories and profound gratitude.
 
-33) `________` | 34) `________` | 35) `________`
-36) `________` | 37) `________` | 38) `________`
-39) `________` | 40) `________` | 41) `________`
-42) `________` | 43) `________` | 44) `________`
+33) `________`
+34) `________`
+35) `________`
+36) `________`
+37) `________`
+38) `________`
+39) `________`
+40) `________`
+41) `________`
+42) `________`
+43) `________`
+44) `________`
 45) `________`
 
 ---
