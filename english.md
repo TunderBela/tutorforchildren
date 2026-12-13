@@ -6,7 +6,7 @@
 </summary>
 
 ## Section A
-**For questions 1 to 10, underline the correct answer**
+*For questions 1 to 10, underline the correct answer*
 
 1) Why did the Johnson family have to leave their own home?<br>
 a) They were moving to a larger house.<br>
@@ -118,39 +118,39 @@ e) Ginger - narrator's sister; Bella - Baker's daughter; Gracie - violinist
 ## Section C
 *For questions 21 to 25, select the option that most accurately defines the meaning of each of the words listed below.*
 
-21) Vacate
-a) To repair something that has been damaged
-b) To leave a place
-c) To enter a building without permission
-d) To clean a particular area
+21) Vacate<br>
+a) To repair something that has been damaged<br>
+b) To leave a place<br>
+c) To enter a building without permission<br>
+d) To clean a particular area<br>
 e) To remain somewhere temporarily
 
-22) Makeshift
-a) Expensive and carefully designed
-b) Intended to last permanently
-c) Created quickly as a temporary solution
-d) Broken and impossible to use
+22) Makeshift<br>
+a) Expensive and carefully designed<br>
+b) Intended to last permanently<br>
+c) Created quickly as a temporary solution<br>
+d) Broken and impossible to use<br>
 e) Small but extremely comfortable
 
-23) Mesmerised
-a) Completely fascinated or absorbed
-b) Deeply disappointed
-c) Slightly confused
-d) Extremely frightened
+23) Mesmerised<br>
+a) Completely fascinated or absorbed<br>
+b) Deeply disappointed<br>
+c) Slightly confused<br>
+d) Extremely frightened<br>
 e) Easily distracted
 
-24) Sarcastic
-a) Speaking in a nervous and uncertain manner
-b) Speaking very formally
-c) Using words that mock or ridicule someone
-d) Speaking kindly to encourage someone
+24) Sarcastic<br>
+a) Speaking in a nervous and uncertain manner<br>
+b) Speaking very formally<br>
+c) Using words that mock or ridicule someone<br>
+d) Speaking kindly to encourage someone<br>
 e) Refusing to express an opinion
 
-25) Peculiar
-a) Ordinary and predictable
-b) Strange or unusual
-c) Dangerous and threatening
-d) Brief and unimportant
+25) Peculiar<br>
+a) Ordinary and predictable<br>
+b) Strange or unusual<br>
+c) Dangerous and threatening<br>
+d) Brief and unimportant<br>
 e) Difficult to remember
 
 ---
@@ -158,60 +158,60 @@ e) Difficult to remember
 ## Section D
 **Use the passage to answer the inference questions 26 to 32. Each question has TWO correct answers. You must select BOTH correct answers to receive a mark, and no half marks are provided.**
 
-26) What can we infer about Mr and Mrs Baker from their behaviour towards the Johnson family?
-a) They were patient with the disruption.
-b) They wanted the Johnsons to leave quickly.
-c) They were generous towards their friends.
-d) They disliked having young children around.
+26) What can we infer about Mr and Mrs Baker from their behaviour towards the Johnson family?<br>
+a) They were patient with the disruption.<br>
+b) They wanted the Johnsons to leave quickly.<br>
+c) They were generous towards their friends.<br>
+d) They disliked having young children around.<br>
 e) They expected something in return for their help.
 
-27) Why does the narrator describe the mornings as "particularly dreadful"?
-a) The children regularly arrived late for school.
-b) Johnny refused to get ready.
-c) Their father no longer drove them to school.
-d) Their morning routine required considerably more effort.
+27) Why does the narrator describe the mornings as "particularly dreadful"?<br>
+a) The children regularly arrived late for school.<br>
+b) Johnny refused to get ready.<br>
+c) Their father no longer drove them to school.<br>
+d) Their morning routine required considerably more effort.<br>
 e) They had to wake up earlier than they were accustomed to.
 
-28) What does the narrator's description of the PlayStation as his “only real escape” suggest?
-a) The loft provided some relief from the crowded household.
-b) He disliked spending any time with his family.
-c) His brothers prevented him from using other rooms.
-d) Being there allowed him to feel that life was normal again briefly.
+28) What does the narrator's description of the PlayStation as his “only real escape” suggest?<br>
+a) The loft provided some relief from the crowded household.<br>
+b) He disliked spending any time with his family.<br>
+c) His brothers prevented him from using other rooms.<br>
+d) Being there allowed him to feel that life was normal again briefly.<br>
 e) He intended to sleep in the loft permanently.
 
-29) What can we infer from the narrator's reaction to Ginger's violin playing?
-a) He thought Ginger was an accomplished musician.
-b) He found her performance amusingly poor.
-c) He wanted Bella and Gracie to laugh at Ginger.
-d) He had learnt to control his reaction to avoid being hurtful.
+29) What can we infer from the narrator's reaction to Ginger's violin playing?<br>
+a) He thought Ginger was an accomplished musician.<br>
+b) He found her performance amusingly poor.<br>
+c) He wanted Bella and Gracie to laugh at Ginger.<br>
+d) He had learnt to control his reaction to avoid being hurtful.<br>
 e) He was jealous because he could not play an instrument.
 
-30) What is suggested by the sentence, "Yet, strangely, it felt almost deafening"?
-a) The narrator had become accustomed to living with constant noise.
-b) His bedroom was actually noisier than the Bakers' house.
-c) Ginger's violin could still be heard from the Bakers' house.
-d) The sudden quietness made him more conscious of what was now absent.
+30) What is suggested by the sentence, "Yet, strangely, it felt almost deafening"?<br>
+a) The narrator had become accustomed to living with constant noise.<br>
+b) His bedroom was actually noisier than the Bakers' house.<br>
+c) Ginger's violin could still be heard from the Bakers' house.<br>
+d) The sudden quietness made him more conscious of what was now absent.<br>
 e) The narrator had developed difficulty hearing.
 
-31) What does the narrator's "unexpected sadness" when leaving the Bakers suggest?
-a) He feared returning to his repaired house.
-b) He wanted the builders to continue working.
-c) He had become emotionally attached to the shared experience.
-d) He had completely forgotten how difficult the arrangement had been.
+31) What does the narrator's "unexpected sadness" when leaving the Bakers suggest?<br>
+a) He feared returning to his repaired house.<br>
+b) He wanted the builders to continue working.<br>
+c) He had become emotionally attached to the shared experience.<br>
+d) He had completely forgotten how difficult the arrangement had been.<br>
 e) His feelings about living with the Bakers had changed over time.
 
-32) What can we infer from the final paragraph about the narrator's view of the whole experience?
-a) He believes the experience brought the two families closer together.
-b) He wishes the Johnsons had never stayed with the Bakers.
-c) He believes difficult experiences can later become fond memories.
-d) He thinks living in a crowded house is preferable to having your own home.
+32) What can we infer from the final paragraph about the narrator's view of the whole experience?<br>
+a) He believes the experience brought the two families closer together.<br>
+b) He wishes the Johnsons had never stayed with the Bakers.<br>
+c) He believes difficult experiences can later become fond memories.<br>
+d) He thinks living in a crowded house is preferable to having your own home.<br>
 e) He regrets returning to his family home.
 
 ---
 
 ## Section E
 *For Questions 33 to 45:*
-This paragraph contains many spelling errors. Identify 13 misspelt words, underline them, and rewrite the correct spellings in the space provided. The words do not need to be listed in the order they appear.
+**This paragraph contains many spelling errors. Identify 13 misspelt words, underline them, and rewrite the correct spellings in the space provided. The words do not need to be listed in the order they appear.**
 
 ### Life Lesson
 
@@ -232,16 +232,16 @@ Ultimately, hapiness does not always emerge from comfort or perfection. Sometime
 ---
 
 ## Section F
-For Questions 46 to 50, underline the suitable word from the given choices
+*For Questions 46 to 50, underline the suitable word from the given choices*
 
-46) The AtoZ pupil gave such a `________` explanation that even the most difficult Maths problem became easy to understand.
+46) The Dumb High School gave such a `________` explanation that even the most difficult Maths problem became easy to understand.
 a) coherent
 b) reluctant
 c) hostile
 d) obscure
 e) reckless
 
-47) Despite facing several challenging questions in the AtoZ Mock Test, Rohan remained `________` and continued working calmly.
+47) Despite facing several challenging questions in the Dumb Mock Test, Rohan remained `________` and continued working calmly.
 a) frivolous
 b) composed
 c) arrogant
@@ -272,7 +272,7 @@ e) deficient
 ---
 
 ## Section G
-For Questions 51 to 55, choose the word that means the same or nearly the same as the word in bold.
+*For Questions 51 to 55, choose the word that means the same or nearly the same as the word in bold.*
 
 51) Despite repeated setbacks, the scientist remained **tenacious** and refused to abandon her research.
 a) determined
