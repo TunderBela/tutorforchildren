@@ -42,7 +42,7 @@ Adding big numbers with decimals comes down to one golden rule:<br>
 Add `1,482,950.4` + `67,819.725` + `3,004`:
 
 ```
-      1,482,950.400
+       1,482,950.400
      +   67,819.725
      +    3,004.000
       -------------
