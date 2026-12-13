@@ -8,75 +8,75 @@
 ## Section A
 *For questions 1 to 10, underline the correct answer*
 
-1) Why did the Johnson family have to leave their own home?<br>
-a) They were moving to a larger house.<br>
-b) Their house had a subsidence problem.<br>
-c) Their house had been flooded.<br>
-d) They wanted to live closer to school.<br>
-e) Their house was being sold.
+1) Why did the Johnson family have to leave their own home?
+    * a) They were moving to a larger house.
+    * b) Their house had a subsidence problem.
+    * c) Their house had been flooded.
+    * d) They wanted to live closer to school.
+    * e) Their house was being sold.
 
-3) Who offered the Johnson family somewhere to stay?<br>
-a) Mr Baker<br>
-b) The narrator's teacher<br>
-c) Mrs Johnson's sister<br>
-d) The narrator's grandparents<br>
-e) One of their neighbours
+3) Who offered the Johnson family somewhere to stay?
+    * a) Mr Baker
+    * b) The narrator's teacher
+    * c) Mrs Johnson's sister
+    * d) The narrator's grandparents
+    * e) One of their neighbours
 
-4) How did the narrator travel home on the particular evening described?<br>
-a) By train<br>
-b) On foot<br>
-c) By bicycle<br>
-d) By bus<br>
-e) By car
+4) How did the narrator travel home on the particular evening described?
+    * a) By train
+    * b) On foot
+    * c) By bicycle
+    * d) By bus
+    * e) By car
 
-5) Where did the Johnson family create their makeshift sleeping area?<br>
-a) In the kitchen<br>
-b) In the loft<br>
-c) In the living room<br>
-d) In the hallway<br>
-e) In the dining room
+5) Where did the Johnson family create their makeshift sleeping area?
+    * a) In the kitchen
+    * b) In the loft
+    * c) In the living room
+    * d) In the hallway
+    * e) In the dining room
 
-6) What instrument was Ginger playing?<br>
-a) The piano<br>
-b) The flute<br>
-c) The guitar<br>
-d) The violin<br>
-e) The trumpet
+6) What instrument was Ginger playing?
+    * a) The piano
+    * b) The flute
+    * c) The guitar
+    * d) The violin
+    * e) The trumpet
 
-7) What two things did the Johnson children have to do to their sleeping area before breakfast? (Select the one option that gives both correct answers.)<br>
-a) Fold their clothes and move their pillows<br>
-b) Deflate their airbeds and fold their blankets<br>
-c) Make their beds and sweep the living room<br>
-d) Carry their airbeds upstairs and collect their clothes<br>
-e) Fold their blankets and move the sofa
+7) What two things did the Johnson children have to do to their sleeping area before breakfast? (Select the one option that gives both correct answers.)
+    * a) Fold their clothes and move their pillows
+    * b) Deflate their airbeds and fold their blankets
+    * c) Make their beds and sweep the living room
+    * d) Carry their airbeds upstairs and collect their clothes
+    * e) Fold their blankets and move the sofa
 
-8) Which statement correctly describes the narrator's usual journey to school before and after leaving the family home?<br>
-a) He previously travelled by car but could now walk.<br>
-b) He previously took the bus but was now driven by his father.<br>
-c) He previously lived within walking distance but was now usually driven by his father.<br>
-d) He previously cycled but now travelled by bus every day.<br>
-e) He was driven by his father both before and after moving.
+8) Which statement correctly describes the narrator's usual journey to school before and after leaving the family home?
+    * a) He previously travelled by car but could now walk.
+    * b) He previously took the bus but was now driven by his father.
+    * c) He previously lived within walking distance but was now usually driven by his father.
+    * d) He previously cycled but now travelled by bus every day.
+    * e) He was driven by his father both before and after moving.
 
-9) Which two activities did the narrator mention doing with the younger children?<br>
-a) Playing football and building models<br>
-b) Building car tracks and playing "bulldog"<br>
-c) Playing computer games and building car tracks<br>
-d) Watching television and playing "bulldog"<br>
-e) Playing board games and building models
+9) Which two activities did the narrator mention doing with the younger children?
+    * a) Playing football and building models
+    * b) Building car tracks and playing "bulldog"
+    * c) Playing computer games and building car tracks
+    * d) Watching television and playing "bulldog"
+    * e) Playing board games and building models
 
-10) Which sequence of events is correct?<br>
-a) The narrator heard the violin → arrived home → went towards the loft → saw Ginger.<br>
-b) The narrator arrived home → saw Ginger playing → climbed the stairs → decided to use the PlayStation.<br>
-c) The narrator arrived home → slipped in unnoticed → encountered Ginger playing → tiptoed away.<br>
-d) The narrator played on the PlayStation → came downstairs → saw Ginger → left the house.<br>
-e) The narrator arrived home → spoke to his parents → saw Ginger → joined the younger children.
+10) Which sequence of events is correct?
+    * a) The narrator heard the violin → arrived home → went towards the loft → saw Ginger.
+    * b) The narrator arrived home → saw Ginger playing → climbed the stairs → decided to use the PlayStation.
+    * c) The narrator arrived home → slipped in unnoticed → encountered Ginger playing → tiptoed away.
+    * d) The narrator played on the PlayStation → came downstairs → saw Ginger → left the house.
+    * e) The narrator arrived home → spoke to his parents → saw Ginger → joined the younger children.
 
-11) Which option correctly matches the three girls with what is described in the passage?<br>
-a) Ginger - violinist; Bella - audience member; Gracie - audience member<br>
-b) Ginger - audience member; Bella - violinist; Gracie - audience member<br>
-c) Ginger - violinist; Bella - Baker's daughter; Gracie - narrator's sister<br>
-d) Ginger - Baker's daughter; Bella - violinist; Gracie - narrator's sister<br>
-e) Ginger - narrator's sister; Bella - Baker's daughter; Gracie - violinist
+11) Which option correctly matches the three girls with what is described in the passage?
+    * a) Ginger - violinist; Bella - audience member; Gracie - audience member
+    * b) Ginger - audience member; Bella - violinist; Gracie - audience member
+    * c) Ginger - violinist; Bella - Baker's daughter; Gracie - narrator's sister
+    * d) Ginger - Baker's daughter; Bella - violinist; Gracie - narrator's sister
+    * e) Ginger - narrator's sister; Bella - Baker's daughter; Gracie - violinist
 
 ---
 
@@ -118,94 +118,94 @@ e) Ginger - narrator's sister; Bella - Baker's daughter; Gracie - violinist
 ## Section C
 *For questions 21 to 25, select the option that most accurately defines the meaning of each of the words listed below.*
 
-21) Vacate<br>
-a) To repair something that has been damaged<br>
-b) To leave a place<br>
-c) To enter a building without permission<br>
-d) To clean a particular area<br>
-e) To remain somewhere temporarily
+21) Vacate
+    * a) To repair something that has been damaged
+    * b) To leave a place
+    * c) To enter a building without permission
+    * d) To clean a particular area
+    * e) To remain somewhere temporarily
 
-22) Makeshift<br>
-a) Expensive and carefully designed<br>
-b) Intended to last permanently<br>
-c) Created quickly as a temporary solution<br>
-d) Broken and impossible to use<br>
-e) Small but extremely comfortable
+22) Makeshift
+    * a) Expensive and carefully designed
+    * b) Intended to last permanently
+    * c) Created quickly as a temporary solution
+    * d) Broken and impossible to use
+    * e) Small but extremely comfortable
 
-23) Mesmerised<br>
-a) Completely fascinated or absorbed<br>
-b) Deeply disappointed<br>
-c) Slightly confused<br>
-d) Extremely frightened<br>
-e) Easily distracted
+23) Mesmerised
+    * a) Completely fascinated or absorbed
+    * b) Deeply disappointed
+    * c) Slightly confused
+    * d) Extremely frightened
+    * e) Easily distracted
 
-24) Sarcastic<br>
-a) Speaking in a nervous and uncertain manner<br>
-b) Speaking very formally<br>
-c) Using words that mock or ridicule someone<br>
-d) Speaking kindly to encourage someone<br>
-e) Refusing to express an opinion
+24) Sarcastic
+    * a) Speaking in a nervous and uncertain manner
+    * b) Speaking very formally
+    * c) Using words that mock or ridicule someone
+    * d) Speaking kindly to encourage someone
+    * e) Refusing to express an opinion
 
-25) Peculiar<br>
-a) Ordinary and predictable<br>
-b) Strange or unusual<br>
-c) Dangerous and threatening<br>
-d) Brief and unimportant<br>
-e) Difficult to remember
+25) Peculiar
+    * a) Ordinary and predictable
+    * b) Strange or unusual
+    * c) Dangerous and threatening
+    * d) Brief and unimportant
+    * e) Difficult to remember
 
 ---
 
 ## Section D
 **Use the passage to answer the inference questions 26 to 32. Each question has TWO correct answers. You must select BOTH correct answers to receive a mark, and no half marks are provided.**
 
-26) What can we infer about Mr and Mrs Baker from their behaviour towards the Johnson family?<br>
-a) They were patient with the disruption.<br>
-b) They wanted the Johnsons to leave quickly.<br>
-c) They were generous towards their friends.<br>
-d) They disliked having young children around.<br>
-e) They expected something in return for their help.
+26) What can we infer about Mr and Mrs Baker from their behaviour towards the Johnson family?
+    * a) They were patient with the disruption.
+    * b) They wanted the Johnsons to leave quickly.
+    * c) They were generous towards their friends.
+    * d) They disliked having young children around.
+    * e) They expected something in return for their help.
 
-27) Why does the narrator describe the mornings as "particularly dreadful"?<br>
-a) The children regularly arrived late for school.<br>
-b) Johnny refused to get ready.<br>
-c) Their father no longer drove them to school.<br>
-d) Their morning routine required considerably more effort.<br>
-e) They had to wake up earlier than they were accustomed to.
+27) Why does the narrator describe the mornings as "particularly dreadful"?
+    * a) The children regularly arrived late for school.
+    * b) Johnny refused to get ready.
+    * c) Their father no longer drove them to school.
+    * d) Their morning routine required considerably more effort.
+    * e) They had to wake up earlier than they were accustomed to.
 
-28) What does the narrator's description of the PlayStation as his “only real escape” suggest?<br>
-a) The loft provided some relief from the crowded household.<br>
-b) He disliked spending any time with his family.<br>
-c) His brothers prevented him from using other rooms.<br>
-d) Being there allowed him to feel that life was normal again briefly.<br>
-e) He intended to sleep in the loft permanently.
+28) What does the narrator's description of the PlayStation as his “only real escape” suggest?
+    * a) The loft provided some relief from the crowded household.
+    * b) He disliked spending any time with his family.
+    * c) His brothers prevented him from using other rooms.
+    * d) Being there allowed him to feel that life was normal again briefly.
+    * e) He intended to sleep in the loft permanently.
 
-29) What can we infer from the narrator's reaction to Ginger's violin playing?<br>
-a) He thought Ginger was an accomplished musician.<br>
-b) He found her performance amusingly poor.<br>
-c) He wanted Bella and Gracie to laugh at Ginger.<br>
-d) He had learnt to control his reaction to avoid being hurtful.<br>
-e) He was jealous because he could not play an instrument.
+29) What can we infer from the narrator's reaction to Ginger's violin playing?
+    * a) He thought Ginger was an accomplished musician.
+    * b) He found her performance amusingly poor.
+    * c) He wanted Bella and Gracie to laugh at Ginger.
+    * d) He had learnt to control his reaction to avoid being hurtful.
+    * e) He was jealous because he could not play an instrument.
 
-30) What is suggested by the sentence, "Yet, strangely, it felt almost deafening"?<br>
-a) The narrator had become accustomed to living with constant noise.<br>
-b) His bedroom was actually noisier than the Bakers' house.<br>
-c) Ginger's violin could still be heard from the Bakers' house.<br>
-d) The sudden quietness made him more conscious of what was now absent.<br>
-e) The narrator had developed difficulty hearing.
+30) What is suggested by the sentence, "Yet, strangely, it felt almost deafening"?
+    * a) The narrator had become accustomed to living with constant noise.
+    * b) His bedroom was actually noisier than the Bakers' house.
+    * c) Ginger's violin could still be heard from the Bakers' house.
+    * d) The sudden quietness made him more conscious of what was now absent.
+    * e) The narrator had developed difficulty hearing.
 
-31) What does the narrator's "unexpected sadness" when leaving the Bakers suggest?<br>
-a) He feared returning to his repaired house.<br>
-b) He wanted the builders to continue working.<br>
-c) He had become emotionally attached to the shared experience.<br>
-d) He had completely forgotten how difficult the arrangement had been.<br>
-e) His feelings about living with the Bakers had changed over time.
+31) What does the narrator's "unexpected sadness" when leaving the Bakers suggest?
+    * a) He feared returning to his repaired house.
+    * b) He wanted the builders to continue working.
+    * c) He had become emotionally attached to the shared experience.
+    * d) He had completely forgotten how difficult the arrangement had been.
+    * e) His feelings about living with the Bakers had changed over time.
 
-32) What can we infer from the final paragraph about the narrator's view of the whole experience?<br>
-a) He believes the experience brought the two families closer together.<br>
-b) He wishes the Johnsons had never stayed with the Bakers.<br>
-c) He believes difficult experiences can later become fond memories.<br>
-d) He thinks living in a crowded house is preferable to having your own home.<br>
-e) He regrets returning to his family home.
+32) What can we infer from the final paragraph about the narrator's view of the whole experience?
+    * a) He believes the experience brought the two families closer together.
+    * b) He wishes the Johnsons had never stayed with the Bakers.
+    * c) He believes difficult experiences can later become fond memories.
+    * d) He thinks living in a crowded house is preferable to having your own home.
+    * e) He regrets returning to his family home.
 
 ---
 
@@ -235,39 +235,39 @@ Ultimately, hapiness does not always emerge from comfort or perfection. Sometime
 *For Questions 46 to 50, underline the suitable word from the given choices*
 
 46) The Dumb High School gave such a `________` explanation that even the most difficult Maths problem became easy to understand.
-a) coherent
-b) reluctant
-c) hostile
-d) obscure
-e) reckless
+    * a) coherent
+    * b) reluctant
+    * c) hostile
+    * d) obscure
+    * e) reckless
 
 47) Despite facing several challenging questions in the Dumb Mock Test, Rohan remained `________` and continued working calmly.
-a) frivolous
-b) composed
-c) arrogant
-d) bewildered
-e) negligent
+    * a) frivolous
+    * b) composed
+    * c) arrogant
+    * d) bewildered
+    * e) negligent
 
 48) The teacher advised the pupils to be `________` when reading comprehension questions, as a single overlooked word could alter the meaning.
-a) impulsive
-b) meticulous
-c) indifferent
-d) gullible
-e) spontaneous
+    * a) impulsive
+    * b) meticulous
+    * c) indifferent
+    * d) gullible
+    * e) spontaneous
 
 49) Mr Bala encouraged the children to `________` their answers with evidence from the passage.
-a) contradict
-b) abandon
-c) substantiate
-d) conceal
-e) diminish
+    * a) contradict
+    * b) abandon
+    * c) substantiate
+    * d) conceal
+    * e) diminish
 
 50) The pupil's argument was so `________` that the teacher was immediately convinced by his reasoning.
-a) persuasive
-b) ambiguous
-c) tedious
-d) irrelevant
-e) deficient
+    * a) persuasive
+    * b) ambiguous
+    * c) tedious
+    * d) irrelevant
+    * e) deficient
 
 ---
 
@@ -275,39 +275,39 @@ e) deficient
 *For Questions 51 to 55, choose the word that means the same or nearly the same as the word in bold.*
 
 51) Despite repeated setbacks, the scientist remained **tenacious** and refused to abandon her research.
-a) determined
-b) impatient
-c) careless
-d) doubtful
-e) secretive
+    * a) determined
+    * b) impatient
+    * c) careless
+    * d) doubtful
+    * e) secretive
 
 52) The politician gave an **ambiguous** response, leaving the audience uncertain about what he truly meant.
-a) convincing
-b) lengthy
-c) unclear
-d) truthful
-e) immediate
+    * a) convincing
+    * b) lengthy
+    * c) unclear
+    * d) truthful
+    * e) immediate
 
 53) The villagers were **apprehensive** as the violent storm approached their homes.
-a) delighted
-b) unconcerned
-c) curious
-d) anxious
-e) exhausted
+    * a) delighted
+    * b) unconcerned
+    * c) curious
+    * d) anxious
+    * e) exhausted
 
-54) The headteacher decided to **reprimand** the pupils after they deliberately ignored several warnings.
-a) praise
-b) rebuke
-c) question
-d) reward
-e) encourage
+    * 54) The headteacher decided to **reprimand** the pupils after they deliberately ignored several warnings.
+    * a) praise
+    * b) rebuke
+    * c) question
+    * d) reward
+    * e) encourage
 
 55) The detective carefully examined the **inconspicuous** mark on the window that everyone else had overlooked.
-a) obvious
-b) insignificant
-c) barely noticeable
-d) suspicious
-e) permanent
+    * a) obvious
+    * b) insignificant
+    * c) barely noticeable
+    * d) suspicious
+    * e) permanent
 
 ---
 
