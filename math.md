@@ -197,17 +197,17 @@ Both sides of each equation must have exactly the same value. Calculate carefull
 
 Study each sequence carefully, identify the hidden rule and complete the pattern by finding the next two numbers. Remember, the rule may involve addition, subtraction, multiplication or decimals, and some patterns may require more than one step.
 
-1) `12, 17, 27, 42, 62,` `______`, `______`
+1) 12, 17, 27, 42, 62, `______`, `______`
 
-2) `250, 225, 195, 160, 120,` `______`, `______`
+2) 250, 225, 195, 160, 120, `______`, `______`
 
-3) `4, 12, 15, 45, 48,` `______`, `______`
+3) 4, 12, 15, 45, 48, `______`, `______`
 
-4) `640, 320, 160, 80,` `______`, `______`
+4) 640, 320, 160, 80, `______`, `______`
 
-5) `5.5, 8, 13, 20.5, 30.5,` `______`, `______`
+5) 5.5, 8, 13, 20.5, 30.5, `______`, `______`
 
-6) `3, 8, 18, 38, 78,` `______`, `______`
+6) 3, 8, 18, 38, 78, `______`, `______`
 
 ---
 
