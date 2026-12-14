@@ -52,7 +52,7 @@ Each question begins with the same starting number, but Route A and Route B foll
 | 2 | 1440 | Divide by 12 → Multiply by 3.5 → Subtract 175 → Add 90 | Subtract 480 → Divide by 8 → Multiply by 2.5 → Subtract 125 | |
 | 3 | 360 | Multiply by 1.5 → Subtract 225 → Divide by 7 → Add 85 | Divide by 0.8 → Add 150 → Multiply by 0.6 → Subtract 95 | |
 | 4 | 2400 | Divide by 8 → Multiply by 2.5 → Subtract 375 → Add 125 | Multiply by 0.75 → Subtract 900 → Divide by 6 → Add 45 | |
-| 5 | 960 | Subtract 360 → Multiply by 1.25 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
+| 5 | 960 | Multiply by 1.25 → Subtract 360 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
 
 <details markdown="2">
  <summary>
@@ -62,10 +62,10 @@ Each question begins with the same starting number, but Route A and Route B foll
 > | Q | Starting Number | Route A | Route B | Answer (Route A or Route B) |
 > | :---: | :---: | :--- | :--- | :---: |
 > | 1 | 240 | 240 × 2.5 = 600<br>600 - 180 = 420<br>420 ÷ 6 = 70<br>70 + 45 = `115` | 240 ÷ 4 = 60<br>60 + 125 = 185<br>185 × 3 = 555<br>555 - 280 = `275` | B |
-> | 2 | 1440 | 1440 ÷ 12 = 120<br>120 × 3.5 = 420<br>420 - 175 = 245<br>245 + 90 = `335` | 175 | A |
-> | 3 | 360 | 130 | 265 | A |
-> | 4 | 2400 | Divide by 8 → Multiply by 2.5 → Subtract 375 → Add 125 | Multiply by 0.75 → Subtract 900 → Divide by 6 → Add 45 | |
-> | 5 | 960 | Subtract 360 → Multiply by 1.25 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
+> | 2 | 1,440 | 1,440 ÷ 12 = 120<br>120 × 3.5 = 420<br>420 - 175 = 245<br>245 + 90 = `335` | 1,440 - 480 = 960<br>960 ÷ 8 = 120<br>120 × 2.5 = 300<br>300 - 125 = `175` | A |
+> | 3 | 360 | 360 × 1.5 = 540<br>540 - 225 = 315<br>315 ÷ 7 = 45<br>45 + 85 = `130` | 360 ÷ 0.8 = 450<br>450 + 150 = 600<br>600 × 0.6 = 360<br>360 - 90 = `270` | B |
+> | 4 | 2,400 | 2,400 ÷ 8 = 300<br>300 × 2.5 = 750<br>750 - 375 = 375<br>375 + 125 = `500` | 2,400 × 0.75 = 1,800<br>1,800 - 900 = 900<br>900 ÷ 6 = 150<br>150 + 45 = `195` | A |
+> | 5 | 960 | 960 × 1.25 = 1,200<br>1,200 - 360 = 840<br>840 ÷ 7 = 120<br>120 + 85 = `205` | 960 ÷ 0.8 = 1,200<br>1,200 - 450 = 750<br>750 × 0.6 = 450<br>450 + 125 = `575` | B |
  
 </details>
 
@@ -74,12 +74,28 @@ Each question begins with the same starting number, but Route A and Route B foll
 ## Section C
 Fill in the blanks.
 
-1) `________` plus 168 is 1025.
+1) `________` plus 168 is 1,025.
 2) 0.85 increased by `________` is 1.5.
-3) The total of 689 and `________` is 1432.
-4) 275 more than `________` is 1064.
+3) The total of 689 and `________` is 1,432.
+4) 275 more than `________` is 1,064.
 5) `________` decreased by 3.75 is 8.65.
 6) `________` multiplied by 3.75 is 48.75.
+
+<details markdown="2">
+<summary>
+ Answers
+</summary>
+
+> | | Answer | Method |
+> | :---: | :--- | :--- |
+> | 1. | `857` plus 168 is 1,025. | 1,025 - 168 |
+> | 2. | 0.85 increased by `0.65` is 1.5. | 1.5 - 0.85 |
+> | 3. | The total of 689 and `743` is 1,432. | 1,432 - 689 |
+> | 4. | 275 more than `789` is 1,064. | 1,064 - 275 |
+> | 5. | `12.4` decreased by 3.75 is 8.65. | 8.65 + 3.75 |
+> | 6. | `13` multiplied by 3.75 is 48.75. | 48.75 ÷ 3.75 |
+
+</details>
 
 ---
 
