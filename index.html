@@ -24,9 +24,13 @@
       --border: #e6dfd1;
     }
 
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: "Calibri", "Chalkboard SE", system-ui, sans-serif;
-      font-size: 16.5px;
+      font-size: clamp(14px, 0.4vw + 14.5px, 17px);
       max-width: 800px;
       margin: 28px auto;
       padding: 0 18px 40px;
@@ -42,7 +46,7 @@
       padding: 12px 14px;
       margin-bottom: 24px;
       background: whitesmoke;
-      border: 2px gainsboro;
+      border: 2px solid gainsboro;
       border-radius: 16px;
       box-shadow: 0 4px 0 rgba(43, 52, 64, 0.05);
     }
@@ -51,32 +55,16 @@
       font-family: "Calibri", "Nunito", system-ui, sans-serif;
       font-weight: 600;
       padding: 8px 18px;
-      border: 2px transparent;
+      border: 2px solid transparent;
       border-radius: 10px;
       background: gainsboro;
-	  box-shadow: 2px 2px 3px dimgray;
+      box-shadow: 2px 2px 3px dimgray;
       color: black;
       cursor: pointer;
-      font-size: 0.98rem;
+      font-size: clamp(0.85rem, 0.3vw + 0.85rem, 1rem);
       letter-spacing: 0.02em;
       transition: transform 0.12s ease, background-color 0.15s ease;
     }
-
-    /* Subtle friendly tint per button
-      nav button[data-file="math.md"] {
-      background: deepskyblue;
-      color: #047857;
-    }
-
-    nav button[data-file="english.md"] {
-      background: darkorange;
-      color: #b45309;
-    }
-
-    nav button[data-file="help.md"] {
-      background: var(--coral-light);
-      color: #c2410c;
-    } */
 
     nav button:hover {
       filter: brightness(1.05);
@@ -85,25 +73,14 @@
     nav button.active {
       background: mediumseagreen;
       color: ivory;
-	  font-weight: 900px;
+      font-weight: 700;
     }
-
-    /* nav button[data-file="math.md"].active {
-      background: mediumseagreen;
-    }
-
-    nav button[data-file="english.md"].active {
-      background: mediumseagreen;
-    }
-
-    nav button[data-file="help.md"].active {
-      background: mediumseagreen;
-    } */
 
     main {
+      min-width: 0;
       background: snow;
       padding: 28px 32px;
-      border: 2px lavender;
+      border: 2px solid lavender;
       border-radius: 5px;
       box-shadow: 1px 1px 3px dimgray;
     }
@@ -119,13 +96,13 @@
     h1:first-child {
       margin-top: 0;
       color: mediumseagreen;
-      font-size: 1.85rem;
+      font-size: clamp(1.4rem, 1.2vw + 1.25rem, 1.9rem);
     }
 
     h2 {
-      font-size: 1.35rem;
+      font-size: clamp(1.1rem, 0.6vw + 1rem, 1.38rem);
       color: snow;
-	  text-align: center;
+      text-align: center;
       background: mediumseagreen;
       display: inline-block;
       padding: 4px 14px;
@@ -133,9 +110,9 @@
     }
 
     h3 {
-      font-size: 1.12rem;
+      font-size: clamp(0.98rem, 0.4vw + 0.92rem, 1.15rem);
       background: mediumseagreen;
-	  padding-left: 5px;
+      padding: 4px 8px;
       color: snow;
       border-radius: 2px;
     }
@@ -160,19 +137,24 @@
     }
 
     table {
+      display: block;
       width: 100%;
+      max-width: 100%;
       border-collapse: separate;
       border-spacing: 0;
       margin: 18px 0;
       border: 2px solid lavender;
       border-radius: 12px;
-      overflow: auto;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      font-size: clamp(0.75rem, 0.5vw + 0.68rem, 0.96rem);
     }
 
     th, td {
       border-bottom: 1px solid lavender;
-      padding: 9px 14px;
+      padding: 8px 12px;
       text-align: left;
+      white-space: nowrap;
     }
 
     th {
@@ -198,49 +180,74 @@
       border-radius: 0 12px 12px 0;
     }
 
-	code {
-	  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  	  background: paleturquoise;
-  	  color: black;
-  	  border-radius: 6px;
-  	  padding: 2px 6px;
-	}
-
-	pre {
-  	  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.9em;
       background: paleturquoise;
-  	  color: black;
-  	  border-radius: 8px;
-  	  padding: 12px 24px;
-	  width: fit-content;
-  	  max-width: 100%;
-	  overflow-x: auto;
-  	  text-align: right;
-  	  line-height: 1.5;
-	}
+      color: black;
+      border-radius: 6px;
+      padding: 2px 6px;
+    }
 
-	pre code {
-  	  background: transparent;
-  	  padding: 0;
-  	  border-radius: 0;
-	}
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: clamp(0.75rem, 0.5vw + 0.68rem, 0.95rem);
+      background: paleturquoise;
+      color: black;
+      border-radius: 8px;
+      padding: 12px 20px;
+      width: fit-content;
+      max-width: 100%;
+      overflow-x: auto;
+      text-align: right;
+      line-height: 1.5;
+    }
 
-	summary {
-		background: lightgreen;
-		color: black;
-    	border: 1px solid;
-    	border-radius: 5px;
-    	line-height: 35px;
-    	padding-left: 10px;
-	}
+    pre code {
+      background: transparent;
+      padding: 0;
+      border-radius: 0;
+      font-size: inherit;
+    }
+
+    summary {
+      background: lightgreen;
+      color: black;
+      border: 1px solid;
+      border-radius: 5px;
+      line-height: 35px;
+      padding-left: 10px;
+      font-size: clamp(0.88rem, 0.35vw + 0.82rem, 1rem);
+    }
 
     @media (max-width: 600px) {
       body {
-        padding: 0 12px 28px;
+        margin: 14px auto;
+        padding: 0 10px 28px;
       }
+
+      nav {
+        gap: 6px;
+        padding: 8px 10px;
+        margin-bottom: 14px;
+        border-radius: 12px;
+      }
+
+      nav button {
+        padding: 6px 12px;
+      }
+
       main {
-        padding: 20px 16px;
-        border-radius: 16px;
+        padding: 16px 12px;
+        border-radius: 12px;
+      }
+
+      th, td {
+        padding: 5px 6px;
+      }
+
+      pre {
+        padding: 10px 12px;
       }
     }
   </style>
