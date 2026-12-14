@@ -2,7 +2,171 @@
 
 <details markdown="1">
 <summary>
-13/12/2016
+ A to Z - Class 3
+</summary>
+
+## Section A
+*Fill in the blanks.*
+
+1) 360 × 3 = `________`
+2) 6,424 + 8,475 = `________`
+3) 2.06 + 4.73 - `________` = 5.28
+4) 7,340 - `________` = 2,685
+5) 5,780 - 32.46 = `________`
+6) `________` - 7.68 = 68.57
+7) 135 × 8 = `________`
+8) 46 × 100 = `________`
+9) 0.37 × 100 = `________`
+10) 5.4 × 1.3 = `________`
+11) 15,750 ÷ 50 = `________`
+12) 360 ÷ 15 = `________`
+
+---
+
+## Section B
+Each question begins with the same starting number, but Route A and Route B follow different calculations. Work through each route carefully, performing the operations in the order given. For each question, determine which route gives the greater answer.
+
+| Q | Starting Number | Route A | Route B | Answer (Route A or Route B) |
+| :---: | :---: | :--- | :--- | :---: |
+| 1 | 240 | Multiply by 2.5 → Subtract 180 → Divide by 6 → Add 45 | Divide by 4 → Add 125 → Multiply by 3 → Subtract 280 | |
+| 2 | 1440 | Divide by 12 → Multiply by 3.5 → Subtract 175 → Add 90 | Subtract 480 → Divide by 8 → Multiply by 2.5 → Subtract 125 | |
+| 3 | 360 | Multiply by 1.5 → Subtract 225 → Divide by 7 → Add 85 | Divide by 0.8 → Add 150 → Multiply by 0.6 → Subtract 95 | |
+| 4 | 2400 | Divide by 8 → Multiply by 2.5 → Subtract 375 → Add 125 | Multiply by 0.75 → Subtract 900 → Divide by 6 → Add 45 | |
+| 5 | 960 | Subtract 360 → Multiply by 1.25 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
+
+---
+
+## Section C
+*Fill in the blanks.*
+
+1) `________` plus 168 is 1025.
+2) 0.85 increased by `________` is 1.5.
+3) The total of 689 and `________` is 1432.
+4) 275 more than `________` is 1064.
+5) `________` decreased by 3.75 is 8.65.
+6) `________` multiplied by 3.75 is 48.75.
+
+---
+
+## Section D
+The AtoZ Ticket Machine sells tickets for different activities. Study the ticket prices carefully and answer the five challenging questions below. Show all your workings and give your answers in pounds and pence where appropriate.
+
+| Ticket Type | Price per Ticket |
+| :--- | :---: |
+| Adult Entry | £12.75 |
+| Child Entry | £8.50 |
+| Family Ticket (2 adults + 2 children) | £39.60 |
+| Adventure Ride | £4.85 |
+| Science Workshop | £6.75 |
+| Express Pass | £9.40 |
+
+1) The AtoZ Educational Services team purchases 7 adult tickets and 13 child tickets for a school trip. They pay using £250. How much change should they receive? `________`
+
+2) Two families, each consisting of 2 adults and 2 children, visit the AtoZ Adventure Park. Family A purchases individual entry tickets, while Family B purchases a family ticket. How much more does Family A pay than Family B? `________`
+
+3) A group of 16 children attends an AtoZ Science Workshop. Each child also purchases an Adventure Ride ticket. If the organiser collects £200 from the parents, how much money remains after purchasing all the tickets? `________`
+
+4) An AtoZ Mock Test group purchases 9 child entry tickets and 6 Express Passes. The ticket machine mistakenly charges £150. How much money should be refunded to the group? `________`
+
+5) The AtoZ Tutors organise a trip for 4 adults and 8 children. They can either purchase individual entry tickets or buy 2 family tickets and 4 additional child tickets. Which option is cheaper, and how much money will they save? `________` `________`
+
+---
+
+## Section E
+Solve each question carefully. You must use your answer from the previous question to solve the next one.
+
+1) An AtoZ bookshop receives 24 boxes of 35 books and sells 275 books. How many remain? `________`
+
+2) Another 185 books arrive. All the books are shared equally among 15 schools. How many does each school receive? `________`
+
+3) Each school sells its books for £8.75 each. What is the total income per school? `________`
+
+4) A school spends £125.50 of its income and shares the remainder equally among 5 classrooms. How much does each receive? `________`
+
+5) Each classroom buys exercise books at £2.40 each. How many can it buy, and how much money remains? `________`
+
+---
+
+## Section F
+Arrange the following measurements in descending order (largest to smallest).
+
+1) 8.75 kg, 6.9 kg, 9.25 kg, 8.7 kg, 7.85 kg, 9.5 kg
+`____________________________________________________________`
+
+2) 750 ml, 1.25 litres, 950 ml, 1.5 litres, 875 ml
+`____________________________________________________________`
+
+3) 3.75 m, 425 cm, 3.8 m, 390 cm, 4.05 m
+`____________________________________________________________`
+
+4) £12.75, 1250p, £13.05, 1295p, £12.8, 1300p
+`____________________________________________________________`
+
+5) 2.5 hours, 145 minutes, 2.75 hours, 160 minutes, 2.25 hours
+`____________________________________________________________`
+
+6) 2.5 weeks, 18 days, 3 weeks, 16 days, 2.75 weeks, 20 days
+`____________________________________________________________`
+
+---
+
+## Section G
+Read each clue carefully and find the mystery number.
+
+1) I am a four-digit number greater than 2000 but less than 3000. I am a multiple of both 9 and 25. My hundreds digit is twice my thousands digit, and my digits add up to 18. I am `________`.
+
+2) I am a three-digit number greater than 500 but less than 600. I am divisible by both 4 and 9. My tens digit is 1 more than my units digit. I am `________`.
+
+3) I am a four-digit number between 4000 and 5000. I am a multiple of both 5 and 9. My hundreds digit is 3, my tens digit is 2 more than my units digit, and my digits add up to 9. I am `________`.
+
+4) I am a three-digit number greater than 600 but less than 700. I am divisible by both 8 and 9. My units digit is twice my tens digit. I am `________`.
+
+5) I am a four-digit number between 7000 and 8000. I am divisible by both 9 and 25. My hundreds digit is 1 less than my thousands digit, and my digits add up to 18. I am `________`.
+
+---
+
+## Section H
+**AtoZ Computer Game - The Ultimate Points Challenge**
+
+1) **Level 1 – The Bonus Round**
+Aarav starts an AtoZ Computer Game with 1250 points. He completes 6 challenges, earning 175 points for each challenge. However, he loses 385 points for breaking the game rules. How many points does he have at the end? `________`
+
+2) **Level 2 – The Mystery Multiplier**
+Tanishka earns 2880 points across 8 levels, scoring an equal number of points in each level. In the bonus round, her points for one level are multiplied by 5. She then loses 275 points. How many points does she score from the bonus round after the deduction? `________`
+
+3) **Level 3 – The Hidden Score**
+Dhruv begins with an unknown number of points. He earns another 750 points before his total is doubled. After losing 1250 points, his final score is 4350 points. How many points did he have at the beginning? `________`
+
+4) **Level 4 – The Final Showdown**
+Aahana and Aarohi compete in the AtoZ Computer Game. Aahana scores 245 points in each of 12 rounds but loses 480 points. Aarohi scores 320 points in each of 9 rounds and receives an additional 175 bonus points. Who wins, and by how many points? `________`
+
+5) **Level 5 – The Ultimate Challenge**
+A team of 5 players earns 12750 points total, shared equally. Each player then triples their share by completing a special challenge but loses 1875 points in the final round. What is the combined final score of all 5 players? `________`
+
+---
+
+## Section I
+Answer the following questions.
+
+1) A warehouse receives 24 boxes, each supposedly containing 48 calculators. However, 7 boxes contain only 35 calculators each. How many calculators are missing from the expected delivery? `________`
+
+2) A customer buys 8 notebooks at £3.75 each and 6 pens at £2.45 each. The cashier charges £48.50. How much has the customer been overcharged? `________`
+
+3) Olivia thinks of a number, subtracts 48, multiplies the result by 5 and then divides by 8. Her final answer is 120. What was her original number? `________`
+
+4) A factory has 2,875 biscuits. Each packet holds 18 biscuits, and each box holds 12 packets. What is the maximum number of completely filled boxes the factory can prepare, and how many biscuits will remain? `________`
+
+5) A pupil calculates 48 × 25 as 48 × 100 ÷ 2 and obtains 2,400. What is the correct answer, and by how much is the pupil's answer too high? `________`
+
+6) A shop offers 6 identical books for £43.50, while another shop sells 4 of the same books for £30.80. How much would a customer save by buying 24 books from the cheaper shop? `________`
+
+7) Two containers hold 1,850 ml and 3,250 ml of water. How many millilitres must be transferred from the second container to the first so that both contain equal amounts? `________`
+
+</details>
+
+<details markdown="1">
+<summary>
+A to Z - Class 2
 </summary>
 
 ## Section A
@@ -42,8 +206,8 @@ Group 2
   * **A)** 24.5 × 10
   * **B)** 300 - 87.5
   * **C)** 125.5 + 98.5
-  * **D)** $450 ÷ 2
-  * **E)** $480 ÷ 2.5$
+  * **D)** 450 ÷ 2
+  * **E)** 480 ÷ 2.5
 
 Group 3
   * **A)** 32.5 × 8
@@ -237,7 +401,7 @@ The Car Park charges customers according to how long they stay. Parking for less
 
 <details markdown="1">
 <summary>
-12/12/2026
+A to Z - Class 1
 </summary>
 
 
