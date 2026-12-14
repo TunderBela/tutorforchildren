@@ -59,7 +59,7 @@ Each question begins with the same starting number, but Route A and Route B foll
   Answers
  </summary>
 
-> | Q | Starting Number | Route A | Route B | Answer (Route A or Route B) |
+> | Q | Starting Number | Route A | Route B | Answer |
 > | :---: | :---: | :--- | :--- | :---: |
 > | 1 | 240 | 240 × 2.5 = 600<br>600 - 180 = 420<br>420 ÷ 6 = 70<br>70 + 45 = `115` | 240 ÷ 4 = 60<br>60 + 125 = 185<br>185 × 3 = 555<br>555 - 280 = `275` | B |
 > | 2 | 1,440 | 1,440 ÷ 12 = 120<br>120 × 3.5 = 420<br>420 - 175 = 245<br>245 + 90 = `335` | 1,440 - 480 = 960<br>960 ÷ 8 = 120<br>120 × 2.5 = 300<br>300 - 125 = `175` | A |
@@ -120,6 +120,22 @@ The AtoZ Ticket Machine sells tickets for different activities. Study the ticket
 4) An AtoZ Mock Test group purchases 9 child entry tickets and 6 Express Passes. The ticket machine mistakenly charges £150. How much money should be refunded to the group? `________`
 
 5) The AtoZ Tutors organise a trip for 4 adults and 8 children. They can either purchase individual entry tickets or buy 2 family tickets and 4 additional child tickets. Which option is cheaper, and how much money will they save? `________` `________`
+
+<details markdown="2">
+<summary>
+ Answers
+</summary>
+
+> | | Answer | Method |
+> | :---: | :--- | :--- |
+> | 1. | `50.25` | 7 × £12.75 = £89.25<br>13 × £8.50 = £110.50<br>£89.25 + £110.50 = £199.75<br>£250 - £199.75 = `£50.25` |
+> | 2. | `£22.60` | **Family A**<br>2 × £12.50 = £25<br>2 × £8.50 = £17<br>**Family B**<br>1 × £39.60<br>£39.60 - £17 = `£22.60` |
+> | 3. | `-£13.60`<br>(They haven't got enough money.) | 16 × £8.50 = £136<br>16 × £4.85 = £77.60<br>£136 + £77.60 = £213.60<br>£200 - £213.60 = `-£13.60` |
+> | 4. | `£93.60` | 9 × £8.50 = £76.50<br>6 × £9.40 = £56.40<br>£150 - £56.40 = `£93.60` |
+> | 5. | `Option B`, `£5.80` | **Option 1**<br>4 × £12.75 = £51<br>8 × £8.50 = £68<br>£51 + £68 = £119<br>**Option 2**<br>2 × £39.60 = £79.20<br>4 × £8.50 = £34<br>£79.20 + £34 = £113.20<br>£119 - £113.20 = `£5.80` |
+
+</details>
+
 
 ---
 
