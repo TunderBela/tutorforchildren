@@ -2,6 +2,293 @@
 
 <details markdown="1">
 <summary>
+   14/12/2026 - More Than Just a Performance
+</summary>
+
+## Section A
+For questions 1 to 10, underline the correct answer
+
+1) Why had the students been disheartened after Mrs Thomas retired?
+a) They thought the Christmas festival would be cancelled.
+b) They believed the school would stop teaching music.
+c) She had played an important role in both their musical and personal development.
+d) She had promised to return for the Christmas festival.
+e) They disliked the teachers who remained at the school.
+
+2) Why is Mr Wilson described as a "godsend"?
+a) He persuaded Mrs Thomas to return to the school.
+b) He arrived when the school was struggling to find someone who could restore the pupils' enthusiasm for music.
+c) He offered to work at the school without being paid.
+d) He had previously taught many of the pupils.
+e) He convinced the school to increase its music budget.
+
+3) What does the phrase "waved a magic wand over them" suggest about Mr Wilson?
+a) He entertained the pupils with magic tricks during rehearsals.
+b) He made the choir successful without requiring them to practise.
+c) His guidance produced a remarkable improvement in the choir.
+d) He replaced the choir with more talented singers.
+e) He encouraged the children to perform unusual songs.
+
+4) Why did the children react differently when Mr Wilson mentioned the retirement home?
+a) They had already performed there several times.
+b) They were frightened of meeting elderly people.
+c) They thought it would be more difficult to sing there.
+d) They considered it less exciting than performing before large crowds elsewhere.
+e) They had been told that the residents disliked Christmas music.
+
+5) Why did the children nevertheless agree to perform at the retirement home?
+a) They had been promised a reward afterwards.
+b) They did not want to disappoint Mr Wilson.
+c) Their parents had already given permission.
+d) They were afraid that Mr Wilson would remove them from the choir.
+e) They knew the retirement home would have a large audience.
+
+6) What caused the children to feel proud when they arrived at Rosewood Retirement Home?
+a) They were shown photographs of previous choirs.
+b) Mr Wilson praised them in front of the residents.
+c) The residents greeted them with great enthusiasm and admiration.
+d) They discovered that hundreds of people were waiting for them.
+e) They were given a special room in which to rehearse.
+
+7) Why did Helen initially giggle when Mr Thomas said that the knight in the painting was him?
+a) She thought his claim was probably a joke.
+b) She recognised him immediately from the painting.
+c) She was embarrassed because her friends were watching.
+d) She thought he had forgotten what the painting showed.
+e) She noticed that he was wearing similar clothes to the knight.
+
+8) What can you infer about Mr Thomas from his conversation with Helen?
+a) He dislikes spending time with children.
+b) He is embarrassed about living in the retirement home.
+c) He is warm and good-humoured and has a strong appreciation for music.
+d) He is disappointed that Helen does not recognise him.
+e) He would rather listen to music alone.
+
+9) Why does the writer describe Mr Thomas's expression as being "full of warmth and nostalgia"?
+a) To suggest that seeing the children and hearing about the choir stirred affectionate memories of the past.
+b) To show that he was becoming tired and wanted to return to his room.
+c) To suggest that he recognised Helen from an earlier visit.
+d) To show that he regretted speaking to Helen about the painting.
+e) To suggest that he wished he could join the choir himself.
+
+10) Which statement best describes how Helen's attitude changes during the visit?
+a) She changes from being excited about the retirement home to finding it disappointing.
+b) She changes from feeling nervous about singing to becoming confident in her musical ability.
+c) She changes from considering the visit unexciting to understanding that their performance could be meaningful to the residents.
+d) She changes from distrusting Mr Wilson to appreciating his decisions.
+e) She changes from feeling sorry for Mr Thomas to becoming frightened of him.
+
+---
+
+## Section B
+For questions 11 to 25, answer the following questions using full sentences
+
+11) Why had the music room felt "empty – almost lifeless" after Mrs Thomas retired? *(1 mark)*
+`______________________________`
+
+12) What does the word "unpolished" suggest about the choir at the beginning of their rehearsals? *(1 mark)*
+`______________________________`
+
+13–14) Why did the pupils become excited when they heard about performing at the cathedral and shopping centres? Give two details from the passage. *(2 marks)*
+`______________________________`
+
+15) What do the children's "uncertain glances" reveal about their feelings when the retirement home is mentioned? *(1 mark)*
+`______________________________`
+
+16–17) How does the writer use the weather and surroundings to describe the choir's arrival at Rosewood Retirement Home? Give two details from the passage. *(2 marks)*
+`______________________________`
+
+18) Why does Helen initially feel uneasy when she meets Mr Thomas, and what causes this feeling to disappear? *(1 mark)*
+`______________________________`
+
+19) What does Mr Thomas mean when he says, "music has a way of keeping the soul young"? *(1 mark)*
+`______________________________`
+
+20–21) How do the residents react to the choir's performance? Give two different reactions and explain what they reveal about the music's effect. *(2 marks)*
+`______________________________`
+
+22–23) Why does the writer mention that Mr Thomas is "quietly humming along" during the performance? What does this detail suggest about him? *(2 marks)*
+`______________________________`
+
+24–25) At the end of the passage, Helen realises that "bringing joy to just one person could make everything worthwhile". Explain how the events at Rosewood Retirement Home have led her to this conclusion. *(2 marks)*
+`______________________________`
+
+---
+
+## Section C
+For questions 26 to 30, select the option that most accurately defines the meaning of each of the words listed below.
+
+26) Unbeknownst
+a) Having been deliberately hidden because it was forbidden
+b) Without being completely certain about what might happen
+c) Without the knowledge of the person or people concerned
+d) Having been recently discovered by a group of people
+e) Without receiving permission from the person in charge
+
+27) Unwavering
+a) Changing frequently because of uncertainty or disagreement
+b) Showing excitement about something about to happen
+c) Continuing with difficulty despite feeling tired or disappointed
+d) Remaining firm, steady and determined without weakening
+e) Becoming increasingly worried when facing a difficult situation
+
+28) Instinctively
+a) Responding correctly because someone has given clear instructions
+b) Acting naturally and immediately without consciously thinking
+c) Behaving nervously because something unexpected has happened
+d) Acting carefully after considering several possible choices
+e) Moving suddenly because of a frightening or dangerous situation
+
+29) Raspy
+a) Deep, powerful and easily heard from far away
+b) Quiet, gentle and pleasant to listen to
+c) High-pitched and unusually loud when someone is speaking
+d) Unsteady and difficult to understand because of nervousness
+e) Rough, harsh or slightly scratchy in sound
+
+30) Nostalgia
+a) A deep sense of pride after achieving something difficult
+b) A sudden feeling of worry caused by an unpleasant memory
+c) A warm or slightly sad feeling when remembering the past
+d) A feeling of disappointment when something enjoyable has ended
+e) A strong feeling of excitement about something in the future
+
+---
+
+## Section D
+For Questions 31 to 40:
+This paragraph contains many spelling errors. Identify 10 misspelt words, underline them, and rewrite the correct spellings in the space provided. The words do not need to be listed in the order they appear.
+
+### Moral of the Story
+
+The story teaches us that the true value of our actions is not measured by how many people notice or applaude us, but by the happiness and positive difference we bring to others. At first, the children are far more excited about performing at the cathedral and busy shopping centres because they imagine large crowds watching and cheering for them. In compareison, visiting a retirement home seems less exciting and less significant.
+
+However, their experience at Rosewood Retirement Home completely changes their perspective. The children discover that their performance has a profonud effect on the residents. Some smile with joy, while others are moved to tears as the Christmas carols awaken preicous memories from their past. Mr Thomas is particullarly touched by the music, and his happiness helps Helen understand the real purpose of their visit.
+
+Helen learns that true fulfillment does not always come from recieving praise, recoginition or attention. Sometimes, making one person smile or giving someone a moment of happiness can be far more meaningful. A simple, selfles act may seem insignificant to the person giving it, yet it can have an enuormous impact on someone else.
+
+The story therefore reminds us of the importance of kindness, compasion and generosity. We should never underestimate the effect our actions can have on others. Even the smallest gessture of kindness can brightan someone's day, create treasured memories and leave a lasting impression.
+
+31) `________` | 32) `________` | 33) `________`
+34) `________` | 35) `________` | 36) `________`
+37) `________` | 38) `________` | 39) `________`
+40) `________`
+
+---
+
+## Section E
+For Questions 41 to 45, choose the word that means the same or nearly the same as the word in bold.
+
+41) Despite several setbacks, Maya remained **resolute** and continued working towards her goal.
+a) uncertain
+b) determined
+c) patient
+d) disillusioned
+e) anxious
+
+42) His explanation was so **ambiguous** that nobody was certain what he actually meant.
+a) lengthy
+b) convincing
+c) humorous
+d) detailed
+e) unclear
+
+43) The judge remained **impartial** and listened carefully to both sides of the disagreement.
+a) impatient
+b) suspicious
+c) unbiased
+d) sympathetic
+e) confused
+
+44) The manager was **reluctant** to make a decision until she had examined all the evidence.
+a) unwilling
+b) eager
+c) unable
+d) determined
+e) prepared
+
+45) The sudden disappearance of the footprints was completely **inexplicable** to the investigators.
+a) unexpected
+b) suspicious
+c) confusing
+d) unbelievable
+e) unexplainable
+
+---
+
+For Questions 46 to 50, choose the most suitable word to complete each sentence.
+
+46) The explorer remained `________` despite the freezing temperatures and difficult conditions.
+a) cautious
+b) resilient
+c) fortunate
+d) obedient
+e) sensible
+
+47) The evidence was so `________` that the investigators immediately began to question their original theory.
+a) ordinary
+b) familiar
+c) suitable
+d) convenient
+e) compelling
+
+48) Priya gave a `________` description of the missing necklace, including its shape, colour and unusual markings.
+a) lengthy
+b) sensible
+c) precise
+d) pleasant
+e) formal
+
+49) The sudden announcement caused `________` confusion among the passengers waiting at the station.
+a) considerable
+b) temporary
+c) widespread
+d) immediate
+e) unexpected
+
+50) The detective was `________` when he noticed that the two witnesses had given completely different accounts of the incident.
+a) relieved
+b) disappointed
+c) astonished
+d) impatient
+e) suspicious
+
+---
+
+## Reading Passage: More Than Just a Performance
+
+The students had been quite disheartened when Mrs Thomas, their much-loved former music teacher, retired the previous year. She had been more than just a teacher to them; she was a mentor, a friend, and the heart of every performance the school had ever staged. For months after her departure, the music room felt empty – almost lifeless as though it had lost its rhythm. The school administration struggled to find a suitable replacement. Then, just as everyone had begun to lose hope, Mr Wilson arrived. To many, he seemed like a godsend – cheerful, talented, and full of innovative ideas that reignited the pupils' enthusiasm for music. Sadly, he had only been hired for a year. The school's ever-tightening budget meant they could not afford to keep him beyond that time, much to the disappointment of everyone who had already grown fond of him.
+
+By late September, rehearsals for the Annual Christmas Carol Festival were in full swing. Each lunchtime, and again after school, the familiar hum of voices drifted down the corridors as thirty boys and girls rehearsed tirelessly. Under Mr Wilson's careful guidance, their voices grew stronger and more unified until they blended together in perfect harmony. What had begun as a group of eager but unpolished singers was now a full-fledged choir. When they sang, it was as if the air itself shimmered with magic – their voices rising and falling like waves, carrying warmth and joy to all who listened. It truly felt as though Mr Wilson had waved a magic wand over them, transforming their ordinary songs into something extraordinary.
+
+Then, one chilly November morning, Mr Wilson gathered the choir and made a surprise announcement. Unbeknownst to any of the students, he had been working behind the scenes to organise a mini-tour around the local community in the weeks leading up to the festival. They would be performing in a number of venues – from cathedrals and shopping centres to the nearby retirement home. The pupils erupted in excitement at the thought of singing at the grand cathedral and bustling shopping malls, imagining crowds of people applauding them. However, when Mr Wilson mentioned the retirement home, the room fell unusually quiet. Although no one dared to complain, a few children exchanged uncertain glances. Performing for elderly residents did not sound nearly as exciting as singing in front of hundreds of Christmas shoppers. Still, no one wanted to disappoint Mr Wilson, whose kind eyes and unwavering enthusiasm had inspired them all. They simply nodded in agreement and promised to give their best.
+
+On the day of the visit, the group arrived at Rosewood Retirement Home, their breath misting in the crisp December air. The large iron gates creaked open as they followed Mr Wilson up the gravel path. Inside, the reception area was warm and cosy, filled with the comforting scent of cinnamon and pine. The children's chatter faded into soft murmurs as they waited for their turn to perform. It was not common to see so many young faces in that place, and the residents who passed by beamed at them as though they were celebrities. The children felt a surge of pride; being greeted with such warmth made them stand a little taller and smile a little brighter.
+
+As they waited, Helen, one of the younger choir members, wandered over to admire a framed painting on the wall. It depicted a knight in shining armour, standing tall with his sword raised high. She studied the painting thoughtfully, wondering how heavy the armour must have been and how the knight could have possibly moved in it. Lost in her thoughts, she did not notice the faint shuffle of footsteps behind her until a shadow fell across the frame. Turning instinctively, she expected to see one of her friends – perhaps Amy or Joshua – but instead she found an elderly gentleman standing there, leaning slightly on a wooden walking stick. His face was lined with age, yet his eyes sparkled mischievously, and his wide grin revealed only two remaining teeth.
+
+At first, Helen felt slightly uneasy, unsure of what to say. But the old man's smile was so genuine that her nerves quickly melted away.
+
+"That picture," he said in a soft, raspy voice, "is of me."
+
+Helen couldn't help but giggle, thinking he was joking, but she nodded politely all the same. The man chuckled too, clearly amused by her reaction.
+
+"My name's Aaron Thomas," he continued warmly. "Who are you, young lady?"
+
+Helen straightened and replied politely, "I'm Helen. I'm part of the school choir. We're here to sing for everyone this evening."
+
+Mr Thomas's eyes lit up. "A choir, you say? How marvellous! It's been years since I've heard one in person. You know, music has a way of keeping the soul young. I can't wait to hear you all sing."
+
+Helen smiled, feeling an unexpected sense of connection. As she rejoined her group, she glanced back to see Mr Thomas still watching her, his expression full of warmth and nostalgia. In that moment, she realised that perhaps visiting the retirement home was not so dull after all – sometimes, the smallest audiences could make the biggest difference.
+
+When the choir finally began to sing, the room seemed to come alive. Their voices filled the hall with warmth and joy as the residents listened in complete silence. Some smiled brightly, while others wiped away tears as memories of Christmases from long ago came flooding back. Helen noticed Mr Thomas sitting in the front row, his eyes shining with happiness as he quietly hummed along. At that moment, Helen understood why Mr Wilson had brought them there. They were not simply singing Christmas carols; they were bringing happiness to people who rarely had the chance to see so many young faces.
+
+As the final note faded, the room burst into cheerful applause. Helen's heart filled with pride. She looked at Mr Thomas, who gave her a grateful smile, and smiled back. Walking out into the cold December evening, Helen realised something important: sometimes, bringing joy to just one person could make everything worthwhile.
+
+</details>
+
+<details markdown="1">
+<summary>
 13/12/2026 - Crowded!
 </summary>
 
