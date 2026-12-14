@@ -41,6 +41,7 @@ Fill in the blanks.
 12) 360 ÷ 15 = `24`
 
 </details>
+
 ---
 
 ## Section B
