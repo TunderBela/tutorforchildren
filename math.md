@@ -46,7 +46,7 @@ Fill in the blanks.
 ## Section B
 Each question begins with the same starting number, but Route A and Route B follow different calculations. Work through each route carefully, performing the operations in the order given. For each question, determine which route gives the greater answer.
 
-| Q | Nr. | Route A | Route B | Answer (Route A or Route B) |
+| Q | Nr. | Route A | Route B | A/B |
 | :---: | :---: | :--- | :--- | :---: |
 | 1 | 240 | Multiply by 2.5 → Subtract 180 → Divide by 6 → Add 45 | Divide by 4 → Add 125 → Multiply by 3 → Subtract 280 | |
 | 2 | 1440 | Divide by 12 → Multiply by 3.5 → Subtract 175 → Add 90 | Subtract 480 → Divide by 8 → Multiply by 2.5 → Subtract 125 | |
