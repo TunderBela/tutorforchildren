@@ -59,10 +59,10 @@ Each question begins with the same starting number, but Route A and Route B foll
   Answers
  </summary>
 
-| Q | Starting Number | Route A | Route B | Answer (Route A or Route B) |
+> | Q | Starting Number | Route A | Route B | Answer (Route A or Route B) |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | 240 | 240 × 2.5 = 600<br>600 - 180 = 420<br>420 ÷ 6 = 70<br>70 + 45 = `115` | 275 | B |
-| 2 | 1440 | 335 | 175 | A |
+| 1 | 240 | 240 × 2.5 = 600<br>600 - 180 = 420<br>420 ÷ 6 = 70<br>70 + 45 = `115` | 240 ÷ 4 = 60<br>60 + 125 = 185<br>185 × 3 = 555<br>555 - 280 = `275` | B |
+| 2 | 1440 | 1440 ÷ 12 = 120<br>120 × 3.5 = 420<br>420 - 175 = 245<br>245 + 90 = `335` | 175 | A |
 | 3 | 360 | 130 | 265 | A |
 | 4 | 2400 | Divide by 8 → Multiply by 2.5 → Subtract 375 → Add 125 | Multiply by 0.75 → Subtract 900 → Divide by 6 → Add 45 | |
 | 5 | 960 | Subtract 360 → Multiply by 1.25 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
