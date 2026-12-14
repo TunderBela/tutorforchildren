@@ -89,16 +89,16 @@
 12) What does the word "unpolished" suggest about the choir at the beginning of their rehearsals?
 `______________________________`
 
-13)
-14) Why did the pupils become excited when they heard about performing at the cathedral and shopping centres? Give two details from the passage.
+13) Why did the pupils become excited when they heard about performing at the cathedral and shopping centres? Give two details from the passage.
 `______________________________`
+14) *(Same as 13.)*
 
 15) What do the children's "uncertain glances" reveal about their feelings when the retirement home is mentioned?
 `______________________________`
 
-16)
-17) How does the writer use the weather and surroundings to describe the choir's arrival at Rosewood Retirement Home? Give two details from the passage.
+16) How does the writer use the weather and surroundings to describe the choir's arrival at Rosewood Retirement Home? Give two details from the passage.
 `______________________________`
+17) *(Same as 16.)*
 
 18) Why does Helen initially feel uneasy when she meets Mr Thomas, and what causes this feeling to disappear?
 `______________________________`
@@ -106,17 +106,17 @@
 19) What does Mr Thomas mean when he says, "music has a way of keeping the soul young"?
 `______________________________`
 
-20)
-21) How do the residents react to the choir's performance? Give two different reactions and explain what they reveal about the music's effect.
+20) How do the residents react to the choir's performance? Give two different reactions and explain what they reveal about the music's effect.
 `______________________________`
+21) *(Same as 20.)*
 
-22)
-23) Why does the writer mention that Mr Thomas is "quietly humming along" during the performance? What does this detail suggest about him?
+22) Why does the writer mention that Mr Thomas is "quietly humming along" during the performance? What does this detail suggest about him?
 `______________________________`
+23) *(Same as 22.)*
 
-24)
-25) At the end of the passage, Helen realises that "bringing joy to just one person could make everything worthwhile". Explain how the events at Rosewood Retirement Home have led her to this conclusion.
+24) At the end of the passage, Helen realises that "bringing joy to just one person could make everything worthwhile". Explain how the events at Rosewood Retirement Home have led her to this conclusion.
 `______________________________`
+25) *(Same as 24.)*
 
 ---
 
