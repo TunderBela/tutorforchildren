@@ -310,6 +310,8 @@ Answer the following questions.
 
 </details>
 
+---
+
 <details markdown="1">
 <summary>
 A to Z - Class 2
@@ -546,6 +548,8 @@ The Car Park charges customers according to how long they stay. Parking for less
 
 4) Sarah says, "If I stay twice as long in the car park, I will always pay twice as much." Is Sarah correct? Use an example from the parking charges table to explain your answer. `______`
 </details>
+
+---
 
 <details markdown="1">
 <summary>
