@@ -539,6 +539,8 @@ Read each set of clues carefully. Use your knowledge of place value, multiples, 
    * *Explanation:* The hundreds digit is 3, leaving $9 - 3 = 6$ for the tens and units digits. Since the tens digit is twice the units digit ($2u + u = 3u = 6$), the units digit is 2 and the tens digit is 4, so the number is `342`.
 5. My mystery number is between 300 and 400. It is a multiple of 25, its tens digit is 5, and the sum of its digits is 8. What is my number? `350`
    * *Explanation:* Between 300 and 400, the multiples of 25 with a tens digit of 5 are 350 and 375. Only `350` has a digit sum of 8 ($3 + 5 + 0 = 8$).
+  
+</details>
 
 ---
 
