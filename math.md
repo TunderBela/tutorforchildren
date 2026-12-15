@@ -5,6 +5,8 @@
  A to Z - Class 3
 </summary>
 
+# Class 3
+
 ## Section A
 Fill in the blanks.
 
@@ -235,6 +237,8 @@ Answer the following questions.
 <summary>
 A to Z - Class 2
 </summary>
+
+# Class 2
 
 ## Section A
 
@@ -471,6 +475,7 @@ The Car Park charges customers according to how long they stay. Parking for less
 A to Z - Class 1
 </summary>
 
+# Class 1
 
 ## Section A
 
@@ -518,6 +523,22 @@ Read each set of clues carefully. Use your knowledge of place value, multiples, 
 3. My mystery number is an odd number between 120 and 140. It is divisible by both 3 and 5. What is my number? `______`
 4. My mystery number has three digits. The hundreds digit is 3. The tens digit is twice the units digit, and the sum of all digits is 9. What is my number? `______`
 5. My mystery number is between 300 and 400. It is a multiple of 25, its tens digit is 5, and the sum of its digits is 8. What is my number? `______`
+
+<details markdown="1">
+<summary>
+ Answers
+</summary>
+
+1. My mystery number is greater than 100 but less than 150. It is a multiple of 11, and the sum of its digits is 6. What is my number? `132`
+   * *Explanation:* Multiples of 11 between 100 and 150 are 110, 121, 132, and 143. Only `132` has digits adding up to 6 ($1 + 3 + 2 = 6$).
+2. My mystery number has two digits. The tens digit is three times the units digit, and the sum of the two digits is 8. What is my number? `62`
+   * *Explanation:* Let the units digit be $u$; then the tens digit is $3u$. Since $3u + u = 4u = 8$, we get $u = 2$ and tens $= 6$, giving `62`.
+3. My mystery number is an odd number between 120 and 140. It is divisible by both 3 and 5. What is my number? `135`
+   * *Explanation:* Numbers divisible by both 3 and 5 are multiples of 15. Between 120 and 140, the multiples of 15 are 135 (odd), and `135` is also divisible by 3 ($1 + 3 + 5 = 9$) and 5.
+4. My mystery number has three digits. The hundreds digit is 3. The tens digit is twice the units digit, and the sum of all digits is 9. What is my number? `342`
+   * *Explanation:* The hundreds digit is 3, leaving $9 - 3 = 6$ for the tens and units digits. Since the tens digit is twice the units digit ($2u + u = 3u = 6$), the units digit is 2 and the tens digit is 4, so the number is `342`.
+5. My mystery number is between 300 and 400. It is a multiple of 25, its tens digit is 5, and the sum of its digits is 8. What is my number? `350`
+   * *Explanation:* Between 300 and 400, the multiples of 25 with a tens digit of 5 are 350 and 375. Only `350` has a digit sum of 8 ($3 + 5 + 0 = 8$).
 
 ---
 
