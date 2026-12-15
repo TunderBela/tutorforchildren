@@ -288,7 +288,7 @@
 
       contentEl.textContent = 'Loading...';
 
-      fetch(fileName)
+      fetch(fileName, { cache: 'no-cache' })
         .then(response => {
           if (!response.ok) throw new Error(`Could not load ${fileName}.`);
           return response.text();
