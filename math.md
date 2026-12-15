@@ -292,7 +292,7 @@ Answer the following questions.
 Answer the following questions.
 
 > 1) A warehouse receives 24 boxes, each supposedly containing 48 calculators. However, 7 boxes contain only 35 calculators each. How many calculators are missing from the expected delivery? `91`
->    * *Explanation:* Each of the 7 incomplete boxes is missing 48 - 35 = 13 calculators. Across 7 boxes, that makes 7 \times 13 = 91 missing calculators.
+>    * *Explanation:* Each of the 7 incomplete boxes is missing $48 - 35 = 13$ calculators. Across 7 boxes, that makes $7 \times 13 = 91$ missing calculators.
 > 2) A customer buys 8 notebooks at £3.75 each and 6 pens at £2.45 each. The cashier charges £48.50. How much has the customer been overcharged? `£3.80`
 >    * *Explanation:* The actual cost is (8 \times £3.75) + (6 \times £2.45) = £30.00 + £14.70 = £44.70. Subtracting this from £48.50 shows the customer was overcharged by £48.50 - £44.70 = £3.80.
 > 3) Olivia thinks of a number, subtracts 48, multiplies the result by 5 and then divides by 8. Her final answer is 120. What was her original number? `240`
