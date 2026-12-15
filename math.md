@@ -1,6 +1,6 @@
 ---
 
-<details markdown="1">
+<details>
 <summary>
  A to Z - Class 3
 </summary>
@@ -23,7 +23,7 @@ Fill in the blanks.
 11) 15,750 ÷ 50 = `________`
 12) 360 ÷ 15 = `________`
 
-<details markdown="2">
+<details class="answers">
   <summary>
    Answers
   </summary>
@@ -56,7 +56,7 @@ Each question begins with the same starting number, but Route A and Route B foll
 | 4 | 2400 | Divide by 8 → Multiply by 2.5 → Subtract 375 → Add 125 | Multiply by 0.75 → Subtract 900 → Divide by 6 → Add 45 | |
 | 5 | 960 | Multiply by 1.25 → Subtract 360 → Divide by 7 → Add 85 | Divide by 0.8 → Subtract 450 → Multiply by 0.6 → Add 125 | |
 
-<details markdown="2">
+<details class="answers">
  <summary>
   Answers
  </summary>
@@ -83,7 +83,7 @@ Fill in the blanks.
 5) `________` decreased by 3.75 is 8.65.
 6) `________` multiplied by 3.75 is 48.75.
 
-<details markdown="2">
+<details class="answers">
 <summary>
  Answers
 </summary>
@@ -123,7 +123,7 @@ The AtoZ Ticket Machine sells tickets for different activities. Study the ticket
 
 5) The AtoZ Tutors organise a trip for 4 adults and 8 children. They can either purchase individual entry tickets or buy 2 family tickets and 4 additional child tickets. Which option is cheaper, and how much money will they save? `________` `________`
 
-<details markdown="2">
+<details class="answers">
 <summary>
  Answers
 </summary>
@@ -154,7 +154,7 @@ Solve each question carefully. You must use your answer from the previous questi
 
 5) Each classroom buys exercise books at £2.40 each. How many can it buy, and how much money remains? `________`
 
-<details markdown="2">
+<details>
 <summary>
  Answers
 </summary>
@@ -215,7 +215,7 @@ Read each clue carefully and find the mystery number.
 4) I am a three-digit number greater than 600 but less than 700. I am divisible by both 8 and 9. My units digit is twice my tens digit. I am `________`.
 5) I am a four-digit number between 7000 and 8000. I am divisible by both 9 and 25. My hundreds digit is 1 less than my thousands digit, and my digits add up to 18. I am `________`.
 
-<details markdown="2">
+<details>
 <summary>
  Answers
 </summary>
@@ -248,7 +248,7 @@ Dhruv begins with an unknown number of points. He earns another 750 points befor
 Aahana and Aarohi compete in the AtoZ Computer Game. Aahana scores 245 points in each of 12 rounds but loses 480 points. Aarohi scores 320 points in each of 9 rounds and receives an additional 175 bonus points. Who wins, and by how many points? `________`
 5) **Level 5 – The Ultimate Challenge**<br>
 A team of 5 players earns 12750 points total, shared equally. Each player then triples their share by completing a special challenge but loses 1875 points in the final round. What is the combined final score of all 5 players? `________`
-<details markdown="2">
+<details>
 <summary>
  Answers
 </summary>
@@ -284,7 +284,7 @@ Answer the following questions.
 6) A shop offers 6 identical books for £43.50, while another shop sells 4 of the same books for £30.80. How much would a customer save by buying 24 books from the cheaper shop? `________`
 7) Two containers hold 1,850 ml and 3,250 ml of water. How many millilitres must be transferred from the second container to the first so that both contain equal amounts? `________`
 
-<details markdown="2">
+<details>
 <summary>
  Answers
 </summary>
@@ -312,7 +312,7 @@ Answer the following questions.
 
 ---
 
-<details markdown="1">
+<details>
 <summary>
 A to Z - Class 2
 </summary>
@@ -551,7 +551,7 @@ The Car Park charges customers according to how long they stay. Parking for less
 
 ---
 
-<details markdown="1">
+<details>
 <summary>
 A to Z - Class 1
 </summary>
@@ -605,7 +605,7 @@ Read each set of clues carefully. Use your knowledge of place value, multiples, 
 4. My mystery number has three digits. The hundreds digit is 3. The tens digit is twice the units digit, and the sum of all digits is 9. What is my number? `______`
 5. My mystery number is between 300 and 400. It is a multiple of 25, its tens digit is 5, and the sum of its digits is 8. What is my number? `______`
 
-<details markdown="1">
+<details>
 <summary>
  Answers
 </summary>
