@@ -60,14 +60,4 @@ Add `1,482,950.4` + `67,819.725` + `3,004`:
 
 • Cramped handwriting: Use squared/graph paper or write one digit per column so carries don't drift.
 
-<iframe
-  width="560"
-  height="315"
-  src="https://youtu.be/qwMr7JrL8t8?si=xsKV-geEGZMke2Kj"
-  title="YouTube video player"
-  frameborder="0"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowfullscreen>
-</iframe>
-
 </details>
