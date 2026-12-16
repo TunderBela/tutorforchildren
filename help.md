@@ -59,4 +59,7 @@ Add `1,482,950.4` + `67,819.725` + `3,004`:
 • Skipping a sanity check: Round each number first (e.g., 1.48M + 0.07M + 0.003M ≈ 1.55M) to catch shifted commas or misplaced points.
 
 • Cramped handwriting: Use squared/graph paper or write one digit per column so carries don't drift.
+
+<Video src="https://youtu.be/qwMr7JrL8t8?si=XnInVMe_Fa3WHmfR" title="How to ADD LARGE NUMBERS with COLUMN METHOD by The Maths Guy" />
+
 </details>
