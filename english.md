@@ -4,7 +4,7 @@
    14/12/2026 - More Than Just a Performance
 </summary>
 
-# More Than Just a Performance
+# Class 2 - More Than Just a Performance
 
 ## Section A
 *For questions 1 to 10, underline the correct answer*
@@ -299,10 +299,14 @@ As the final note faded, the room burst into cheerful applause. Helen's heart fi
 
 </details>
 
+---
+
 <details markdown="1">
 <summary>
 13/12/2026 - Crowded!
 </summary>
+
+# Class 1 - Crowded!
 
 ## Section A
 *For questions 1 to 10, underline the correct answer*
