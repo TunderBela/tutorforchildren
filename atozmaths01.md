@@ -251,7 +251,7 @@ Answers
 4. `____` ► - 18 ► × 6 ► 192
 5. `____` ► + 25 ► × 4 ► - 20 ► 280
 
-<details>
+<details class="answers">
 <summary>
 Answers
 </summary>
