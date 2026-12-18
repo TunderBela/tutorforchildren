@@ -2,16 +2,45 @@
 
 ## Section A
 
-**Fill in the blanks**
+*Fill in the blanks*
 
-1) 782 × 9 = `______`
-2) `______` - 7,812 = 28798
-3) 9.45 + 19.7 - `______` = 0.27
-4) 7,000 - `______` = 999
-5) 2.9 × 1.79 = `______`
-6) `______` × 97 = 9797
-7) 1,919 ÷ 19 = `______`
-8) `______` ÷ 24 = 36
+1. 782 × 9 = `______`
+2. `______` - 7,812 = 28,798
+3. 9.45 + 19.7 - `______` = 0.27
+4. 7,000 - `______` = 999
+5. 2.9 × 1.79 = `______`
+6. `______` × 97 = 9797
+7. 1,919 ÷ 19 = `______`
+8. `______` ÷ 24 = 36
+
+<detials class="answers">
+<summary>
+Answers
+</summary>
+
+1. 782 × 9 = `7,038`
+   - Explanation: Multiplying 782 by 10 gives 7,820. Subtracting one group of 782 gives 7,820 - 782 = 7,038.
+
+2. `36,610` - 7,812 = 28,798
+   - Explanation: Add 7,812 to 28,798 to find the missing starting number: 28,798 + 7,812 = 36,610.
+
+3. 9.45 + 19.7 - `28.88` = 0.27
+   - Explanation: First add 9.45 + 19.70 = 29.15. Then subtract 0.27 to find the missing number: 29.15 - 0.27 = 28.88.
+
+4. 7,000 - `6,001` = 999
+   - Explanation: Subtract 999 from 7,000: 7,000 - 1,000 = 6,000, then add 1 back to get 6,001.
+
+5. 2.9 × 1.79 = `5.191`
+   - Explanation: Ignore the decimals first: 29 × 179 = 5,191 (or 30 × 179 - 179 = 5,370 - 179 = 5,191). Since there are 3 decimal places in total (1 + 2), the answer is 5.191.
+
+6. `101` × 97 = 9,797
+   - Explanation: Notice that 9,797 is 9,700 + 97, which is (100 × 97) + (1 × 97) = 101 × 97.
+
+7. 1,919 ÷ 19 = `101`
+   - Explanation: Break 1,919 into 1,900 + 19. Dividing each part by 19 gives 100 + 1 = 101.
+
+8. `864` ÷ 24 = 36
+   - Explanation: Multiply 36 by 24 to find the missing number: 36 × 20 = 720 and 36 × 4 = 144. Adding them gives 720 + 144 = 864.
 
 ---
 
